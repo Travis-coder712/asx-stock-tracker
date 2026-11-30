@@ -3,21 +3,21 @@
   "peerCount": 100,
   "rankedCount": 99,
   "excludedCount": 1,
-  "aglRank": 63,
-  "aglTsr": -3.1703691450949534,
-  "aglPercentile": 36.7,
-  "median": 5.284403950459593,
+  "aglRank": 65,
+  "aglTsr": -2.8361009167753415,
+  "aglPercentile": 34.7,
+  "median": 5.12733527379674,
   "top": {
     "ticker": "PLS.AX",
     "name": "PLS Group Limited",
-    "tsrPct": 117.18081674478627,
+    "tsrPct": 113.44676900629929,
     "rank": 1,
     "percentile": 100.0
   },
   "bottom": {
-    "ticker": "XRO.AX",
-    "name": "Xero Limited",
-    "tsrPct": -61.443200601283124,
+    "ticker": "LLC.AX",
+    "name": "Lendlease Group",
+    "tsrPct": -62.55807172101178,
     "rank": 99,
     "percentile": 0.0
   },
@@ -25,693 +25,693 @@
     {
       "ticker": "PLS.AX",
       "name": "PLS Group Limited",
-      "tsrPct": 117.18081674478627,
+      "tsrPct": 113.44676900629929,
       "rank": 1,
       "percentile": 100.0
     },
     {
       "ticker": "MIN.AX",
       "name": "Mineral Resources Limited",
-      "tsrPct": 104.93853736231257,
+      "tsrPct": 99.08178932405629,
       "rank": 2,
       "percentile": 99.0
     },
     {
-      "ticker": "AMP.AX",
-      "name": "AMP Limited",
-      "tsrPct": 87.00382294751631,
+      "ticker": "NEM.AX",
+      "name": "Newmont Corporation",
+      "tsrPct": 85.13600915953386,
       "rank": 3,
       "percentile": 98.0
     },
     {
-      "ticker": "NEM.AX",
-      "name": "Newmont Corporation",
-      "tsrPct": 86.35068357778918,
+      "ticker": "AMP.AX",
+      "name": "AMP Limited",
+      "tsrPct": 80.45989677846217,
       "rank": 4,
       "percentile": 96.9
     },
     {
       "ticker": "PRU.AX",
       "name": "Perseus Mining Limited",
-      "tsrPct": 71.41033005871633,
+      "tsrPct": 73.92520853660677,
       "rank": 5,
       "percentile": 95.9
     },
     {
       "ticker": "SFR.AX",
       "name": "Sandfire Resources Limited",
-      "tsrPct": 69.90537427278676,
+      "tsrPct": 63.47576010506077,
       "rank": 6,
       "percentile": 94.9
     },
     {
-      "ticker": "BHP.AX",
-      "name": "BHP Group Limited",
-      "tsrPct": 61.715830197297535,
+      "ticker": "CGF.AX",
+      "name": "Challenger Limited",
+      "tsrPct": 59.338046578937394,
       "rank": 7,
       "percentile": 93.9
     },
     {
-      "ticker": "CGF.AX",
-      "name": "Challenger Limited",
-      "tsrPct": 59.85302701519102,
+      "ticker": "BHP.AX",
+      "name": "BHP Group Limited",
+      "tsrPct": 58.90076934036599,
       "rank": 8,
       "percentile": 92.9
     },
     {
       "ticker": "BSL.AX",
       "name": "BlueScope Steel Limited",
-      "tsrPct": 58.31964153299869,
+      "tsrPct": 55.989907651806824,
       "rank": 9,
       "percentile": 91.8
     },
     {
-      "ticker": "ALD.AX",
-      "name": "Ampol Limited",
-      "tsrPct": 57.71736228091802,
+      "ticker": "ANN.AX",
+      "name": "Ansell Limited",
+      "tsrPct": 55.791697069006595,
       "rank": 10,
       "percentile": 90.8
     },
     {
-      "ticker": "ANN.AX",
-      "name": "Ansell Limited",
-      "tsrPct": 55.284895251220135,
+      "ticker": "ALD.AX",
+      "name": "Ampol Limited",
+      "tsrPct": 53.48253669796779,
       "rank": 11,
       "percentile": 89.8
     },
     {
-      "ticker": "RHC.AX",
-      "name": "Ramsay Health Care Limited",
-      "tsrPct": 54.16830570348523,
+      "ticker": "S32.AX",
+      "name": "South32 Limited",
+      "tsrPct": 52.74978822221319,
       "rank": 12,
       "percentile": 88.8
     },
     {
-      "ticker": "S32.AX",
-      "name": "South32 Limited",
-      "tsrPct": 53.80041727173048,
+      "ticker": "EVN.AX",
+      "name": "Evolution Mining Limited",
+      "tsrPct": 50.382897516298165,
       "rank": 13,
       "percentile": 87.8
     },
     {
-      "ticker": "EVN.AX",
-      "name": "Evolution Mining Limited",
-      "tsrPct": 52.735606877092955,
+      "ticker": "RHC.AX",
+      "name": "Ramsay Health Care Limited",
+      "tsrPct": 47.2328164199181,
       "rank": 14,
       "percentile": 86.7
     },
     {
       "ticker": "APA.AX",
       "name": "APA Group",
-      "tsrPct": 45.733417983828616,
+      "tsrPct": 45.65084467056204,
       "rank": 15,
       "percentile": 85.7
     },
     {
-      "ticker": "RIO.AX",
-      "name": "Rio Tinto Group",
-      "tsrPct": 44.66514376106987,
+      "ticker": "LYC.AX",
+      "name": "Lynas Rare Earths Limited",
+      "tsrPct": 42.8738748676625,
       "rank": 16,
       "percentile": 84.7
     },
     {
       "ticker": "ANZ.AX",
       "name": "ANZ Group Holdings Limited",
-      "tsrPct": 43.256996523490955,
+      "tsrPct": 42.598730538194985,
       "rank": 17,
       "percentile": 83.7
     },
     {
-      "ticker": "LYC.AX",
-      "name": "Lynas Rare Earths Limited",
-      "tsrPct": 39.707544689603026,
+      "ticker": "RIO.AX",
+      "name": "Rio Tinto Group",
+      "tsrPct": 42.27631688369271,
       "rank": 18,
       "percentile": 82.7
     },
     {
       "ticker": "AZJ.AX",
       "name": "Aurizon Holdings Limited",
-      "tsrPct": 39.3378817317523,
+      "tsrPct": 39.455560835091944,
       "rank": 19,
       "percentile": 81.6
     },
     {
-      "ticker": "WDS.AX",
-      "name": "Woodside Energy Group Ltd",
-      "tsrPct": 39.23490585201679,
+      "ticker": "WOW.AX",
+      "name": "Woolworths Group Limited",
+      "tsrPct": 36.802747670721445,
       "rank": 20,
       "percentile": 80.6
     },
     {
-      "ticker": "DNL.AX",
-      "name": "Dyno Nobel Limited",
-      "tsrPct": 38.6181606266006,
+      "ticker": "WDS.AX",
+      "name": "Woodside Energy Group Ltd",
+      "tsrPct": 36.655377914336086,
       "rank": 21,
       "percentile": 79.6
     },
     {
-      "ticker": "WOW.AX",
-      "name": "Woolworths Group Limited",
-      "tsrPct": 35.11449399125526,
+      "ticker": "DNL.AX",
+      "name": "Dyno Nobel Limited",
+      "tsrPct": 32.24721289539856,
       "rank": 22,
       "percentile": 78.6
     },
     {
       "ticker": "WHC.AX",
       "name": "Whitehaven Coal Limited",
-      "tsrPct": 31.181619363094313,
+      "tsrPct": 28.03634012671892,
       "rank": 23,
       "percentile": 77.6
     },
     {
-      "ticker": "ALQ.AX",
-      "name": "ALS Limited",
-      "tsrPct": 27.8427660747711,
+      "ticker": "STO.AX",
+      "name": "Santos Limited",
+      "tsrPct": 24.01072229217607,
       "rank": 24,
       "percentile": 76.5
     },
     {
-      "ticker": "NST.AX",
-      "name": "Northern Star Resources Limited",
-      "tsrPct": 26.775614029407468,
+      "ticker": "IGO.AX",
+      "name": "IGO Limited",
+      "tsrPct": 23.255224987417744,
       "rank": 25,
       "percentile": 75.5
     },
     {
-      "ticker": "STO.AX",
-      "name": "Santos Limited",
-      "tsrPct": 25.889705097603354,
+      "ticker": "DOW.AX",
+      "name": "Downer EDI Limited",
+      "tsrPct": 23.162590167743048,
       "rank": 26,
       "percentile": 74.5
     },
     {
-      "ticker": "IGO.AX",
-      "name": "IGO Limited",
-      "tsrPct": 25.29592815962245,
+      "ticker": "NST.AX",
+      "name": "Northern Star Resources Limited",
+      "tsrPct": 22.80174274922322,
       "rank": 27,
       "percentile": 73.5
     },
     {
-      "ticker": "DOW.AX",
-      "name": "Downer EDI Limited",
-      "tsrPct": 22.42482897667639,
+      "ticker": "ORG.AX",
+      "name": "Origin Energy Limited",
+      "tsrPct": 21.956031313325596,
       "rank": 28,
       "percentile": 72.4
     },
     {
-      "ticker": "ORI.AX",
-      "name": "Orica Limited",
-      "tsrPct": 21.558544401190517,
+      "ticker": "REH.AX",
+      "name": "Reece Limited",
+      "tsrPct": 20.489867003830508,
       "rank": 29,
       "percentile": 71.4
     },
     {
-      "ticker": "ORG.AX",
-      "name": "Origin Energy Limited",
-      "tsrPct": 21.19459122107299,
+      "ticker": "QBE.AX",
+      "name": "QBE Insurance Group Limited",
+      "tsrPct": 20.268709313615663,
       "rank": 30,
       "percentile": 70.4
     },
     {
-      "ticker": "QBE.AX",
-      "name": "QBE Insurance Group Limited",
-      "tsrPct": 19.526341998826304,
+      "ticker": "ORI.AX",
+      "name": "Orica Limited",
+      "tsrPct": 19.975448619648972,
       "rank": 31,
       "percentile": 69.4
     },
     {
       "ticker": "XYZ.AX",
       "name": "Block, Inc.",
-      "tsrPct": 18.697299566856508,
+      "tsrPct": 19.785373245460235,
       "rank": 32,
       "percentile": 68.4
     },
     {
-      "ticker": "SOL.AX",
-      "name": "Washington H. Soul Pattinson and Company Limited",
-      "tsrPct": 17.975609987405416,
+      "ticker": "ALQ.AX",
+      "name": "ALS Limited",
+      "tsrPct": 18.941537924344743,
       "rank": 33,
       "percentile": 67.3
     },
     {
-      "ticker": "MQG.AX",
-      "name": "Macquarie Group Limited",
-      "tsrPct": 16.947541190472993,
+      "ticker": "SOL.AX",
+      "name": "Washington H. Soul Pattinson and Company Limited",
+      "tsrPct": 18.689554232949114,
       "rank": 34,
       "percentile": 66.3
     },
     {
-      "ticker": "WBC.AX",
-      "name": "Westpac Banking Corporation",
-      "tsrPct": 16.24521184993073,
+      "ticker": "CHC.AX",
+      "name": "Charter Hall Group",
+      "tsrPct": 17.736485366763265,
       "rank": 35,
       "percentile": 65.3
     },
     {
       "ticker": "FPH.AX",
       "name": "Fisher & Paykel Healthcare Corporation Limited",
-      "tsrPct": 15.784936552808592,
+      "tsrPct": 17.242517443289064,
       "rank": 36,
       "percentile": 64.3
     },
     {
-      "ticker": "CHC.AX",
-      "name": "Charter Hall Group",
-      "tsrPct": 14.606140336697715,
+      "ticker": "RWC.AX",
+      "name": "Reliance Worldwide Corporation Limited",
+      "tsrPct": 16.91522135708783,
       "rank": 37,
       "percentile": 63.3
     },
     {
-      "ticker": "REH.AX",
-      "name": "Reece Limited",
-      "tsrPct": 14.503969902917667,
+      "ticker": "CPU.AX",
+      "name": "Computershare Limited",
+      "tsrPct": 16.214752948046108,
       "rank": 38,
       "percentile": 62.2
     },
     {
-      "ticker": "CWY.AX",
-      "name": "Cleanaway Waste Management Limited",
-      "tsrPct": 14.340604074991315,
+      "ticker": "WBC.AX",
+      "name": "Westpac Banking Corporation",
+      "tsrPct": 16.07624005551156,
       "rank": 39,
       "percentile": 61.2
     },
     {
-      "ticker": "CPU.AX",
-      "name": "Computershare Limited",
-      "tsrPct": 13.732728974207365,
+      "ticker": "MQG.AX",
+      "name": "Macquarie Group Limited",
+      "tsrPct": 14.716520105773512,
       "rank": 40,
       "percentile": 60.2
     },
     {
-      "ticker": "MPL.AX",
-      "name": "Medibank Private Limited",
-      "tsrPct": 12.675682303690937,
+      "ticker": "CWY.AX",
+      "name": "Cleanaway Waste Management Limited",
+      "tsrPct": 14.460546603582491,
       "rank": 41,
       "percentile": 59.2
     },
     {
-      "ticker": "TLS.AX",
-      "name": "Telstra Group Limited",
-      "tsrPct": 10.354433677329421,
+      "ticker": "MPL.AX",
+      "name": "Medibank Private Limited",
+      "tsrPct": 13.9899441378605,
       "rank": 42,
       "percentile": 58.2
     },
     {
-      "ticker": "TLC.AX",
-      "name": "The Lottery Corporation Limited",
-      "tsrPct": 9.156271727468447,
+      "ticker": "TLS.AX",
+      "name": "Telstra Group Limited",
+      "tsrPct": 11.985084118390144,
       "rank": 43,
       "percentile": 57.1
     },
     {
       "ticker": "TCL.AX",
       "name": "Transurban Group",
-      "tsrPct": 8.925640874136874,
+      "tsrPct": 10.798461258038072,
       "rank": 44,
       "percentile": 56.1
     },
     {
-      "ticker": "GPT.AX",
-      "name": "The GPT Group",
-      "tsrPct": 8.919513301522963,
+      "ticker": "TLC.AX",
+      "name": "The Lottery Corporation Limited",
+      "tsrPct": 10.65930299796487,
       "rank": 45,
       "percentile": 55.1
     },
     {
-      "ticker": "COL.AX",
-      "name": "Coles Group Limited",
-      "tsrPct": 7.550868593805582,
+      "ticker": "GPT.AX",
+      "name": "The GPT Group",
+      "tsrPct": 10.12350567635989,
       "rank": 46,
       "percentile": 54.1
     },
     {
       "ticker": "IAG.AX",
       "name": "Insurance Australia Group Limited",
-      "tsrPct": 6.447816057334688,
+      "tsrPct": 7.672218015632559,
       "rank": 47,
       "percentile": 53.1
     },
     {
-      "ticker": "RWC.AX",
-      "name": "Reliance Worldwide Corporation Limited",
-      "tsrPct": 6.286133400441463,
+      "ticker": "COL.AX",
+      "name": "Coles Group Limited",
+      "tsrPct": 6.5242138187196375,
       "rank": 48,
       "percentile": 52.0
     },
     {
-      "ticker": "NAB.AX",
-      "name": "National Australia Bank Limited",
-      "tsrPct": 5.481477641540788,
+      "ticker": "VCX.AX",
+      "name": "Vicinity Centres",
+      "tsrPct": 5.789887477567546,
       "rank": 49,
       "percentile": 51.0
     },
     {
-      "ticker": "VCX.AX",
-      "name": "Vicinity Centres",
-      "tsrPct": 5.284403950459593,
+      "ticker": "SCG.AX",
+      "name": "Scentre Group",
+      "tsrPct": 5.12733527379674,
       "rank": 50,
       "percentile": 50.0
     },
     {
-      "ticker": "SCG.AX",
-      "name": "Scentre Group",
-      "tsrPct": 4.669360819043145,
+      "ticker": "JHX.AX",
+      "name": "James Hardie Industries plc",
+      "tsrPct": 3.908982061399291,
       "rank": 51,
       "percentile": 49.0
     },
     {
-      "ticker": "FMG.AX",
-      "name": "Fortescue Ltd",
-      "tsrPct": 3.7762822755770697,
+      "ticker": "SDF.AX",
+      "name": "Steadfast Group Limited",
+      "tsrPct": 3.6997206553685436,
       "rank": 52,
       "percentile": 48.0
     },
     {
-      "ticker": "SDF.AX",
-      "name": "Steadfast Group Limited",
-      "tsrPct": 3.7433215701372813,
+      "ticker": "NAB.AX",
+      "name": "National Australia Bank Limited",
+      "tsrPct": 3.4426412315366584,
       "rank": 53,
       "percentile": 46.9
     },
     {
-      "ticker": "JHX.AX",
-      "name": "James Hardie Industries plc",
-      "tsrPct": 2.1706706440464574,
+      "ticker": "FMG.AX",
+      "name": "Fortescue Ltd",
+      "tsrPct": 2.6010660863351465,
       "rank": 54,
       "percentile": 45.9
     },
     {
       "ticker": "ALL.AX",
       "name": "Aristocrat Leisure Limited",
-      "tsrPct": 2.030872768739256,
+      "tsrPct": 2.452210882946515,
       "rank": 55,
       "percentile": 44.9
     },
     {
       "ticker": "SUN.AX",
       "name": "Suncorp Group Limited",
-      "tsrPct": 0.45087448166485355,
+      "tsrPct": 1.680503473303574,
       "rank": 56,
       "percentile": 43.9
     },
     {
-      "ticker": "FLT.AX",
-      "name": "Flight Centre Travel Group Limited",
-      "tsrPct": -0.02801727792802744,
+      "ticker": "AMC.AX",
+      "name": "Amcor plc",
+      "tsrPct": 0.39130659297130777,
       "rank": 57,
       "percentile": 42.9
     },
     {
-      "ticker": "AMC.AX",
-      "name": "Amcor plc",
-      "tsrPct": -0.10747091265153053,
+      "ticker": "ASX.AX",
+      "name": "ASX Limited",
+      "tsrPct": -0.33296746540556477,
       "rank": 58,
       "percentile": 41.8
     },
     {
-      "ticker": "ASX.AX",
-      "name": "ASX Limited",
-      "tsrPct": -0.9939559578904134,
+      "ticker": "FLT.AX",
+      "name": "Flight Centre Travel Group Limited",
+      "tsrPct": -0.6049968388971427,
       "rank": 59,
       "percentile": 40.8
     },
     {
       "ticker": "BOQ.AX",
       "name": "Bank of Queensland Limited",
-      "tsrPct": -1.8566837163005334,
+      "tsrPct": -1.2152073893179294,
       "rank": 60,
       "percentile": 39.8
     },
     {
       "ticker": "MTS.AX",
       "name": "Metcash Limited",
-      "tsrPct": -2.6738513183235613,
+      "tsrPct": -2.0003144909552906,
       "rank": 61,
       "percentile": 38.8
     },
     {
       "ticker": "WES.AX",
       "name": "Wesfarmers Limited",
-      "tsrPct": -2.709273418448077,
+      "tsrPct": -2.0241234841644307,
       "rank": 62,
       "percentile": 37.8
     },
     {
-      "ticker": "AGL.AX",
-      "name": "AGL Energy Limited",
-      "tsrPct": -3.1703691450949534,
+      "ticker": "QAN.AX",
+      "name": "Qantas Airways Limited",
+      "tsrPct": -2.0444222841127346,
       "rank": 63,
       "percentile": 36.7
     },
     {
       "ticker": "BXB.AX",
       "name": "Brambles Limited",
-      "tsrPct": -3.4014012310197295,
+      "tsrPct": -2.2584180812984744,
       "rank": 64,
       "percentile": 35.7
     },
     {
-      "ticker": "CBA.AX",
-      "name": "Commonwealth Bank of Australia",
-      "tsrPct": -4.188796192786414,
+      "ticker": "AGL.AX",
+      "name": "AGL Energy Limited",
+      "tsrPct": -2.8361009167753415,
       "rank": 65,
       "percentile": 34.7
     },
     {
-      "ticker": "QAN.AX",
-      "name": "Qantas Airways Limited",
-      "tsrPct": -5.208748690081788,
+      "ticker": "CBA.AX",
+      "name": "Commonwealth Bank of Australia",
+      "tsrPct": -3.473422973372775,
       "rank": 66,
       "percentile": 33.7
     },
     {
       "ticker": "DXS.AX",
       "name": "DEXUS",
-      "tsrPct": -6.860877709194558,
+      "tsrPct": -5.826172679887486,
       "rank": 67,
       "percentile": 32.7
     },
     {
-      "ticker": "A2M.AX",
-      "name": "The a2 Milk Company Limited",
-      "tsrPct": -7.334416384094567,
+      "ticker": "ORA.AX",
+      "name": "Orora Limited",
+      "tsrPct": -6.640752481945411,
       "rank": 68,
       "percentile": 31.6
     },
     {
-      "ticker": "ORA.AX",
-      "name": "Orora Limited",
-      "tsrPct": -7.825139102916234,
+      "ticker": "SIG.AX",
+      "name": "Sigma Healthcare Limited",
+      "tsrPct": -7.250730007559492,
       "rank": 69,
       "percentile": 30.6
     },
     {
-      "ticker": "LNW.AX",
-      "name": "Light & Wonder, Inc.",
-      "tsrPct": -8.131606888698585,
+      "ticker": "HUB.AX",
+      "name": "HUB24 Limited",
+      "tsrPct": -8.48586320613438,
       "rank": 70,
       "percentile": 29.6
     },
     {
       "ticker": "BEN.AX",
       "name": "Bendigo and Adelaide Bank Limited",
-      "tsrPct": -8.350687824322877,
+      "tsrPct": -8.977252668033353,
       "rank": 71,
       "percentile": 28.6
     },
     {
-      "ticker": "SIG.AX",
-      "name": "Sigma Healthcare Limited",
-      "tsrPct": -8.353875360869035,
+      "ticker": "LNW.AX",
+      "name": "Light & Wonder, Inc.",
+      "tsrPct": -9.529254997220715,
       "rank": 72,
       "percentile": 27.6
     },
     {
-      "ticker": "HUB.AX",
-      "name": "HUB24 Limited",
-      "tsrPct": -9.745304364017915,
+      "ticker": "A2M.AX",
+      "name": "The a2 Milk Company Limited",
+      "tsrPct": -9.629165127652827,
       "rank": 73,
       "percentile": 26.5
     },
     {
       "ticker": "RMD.AX",
       "name": "ResMed Inc.",
-      "tsrPct": -9.78939918610381,
+      "tsrPct": -9.686959322137035,
       "rank": 74,
       "percentile": 25.5
     },
     {
       "ticker": "MGR.AX",
       "name": "Mirvac Group",
-      "tsrPct": -10.805927283580985,
+      "tsrPct": -10.083925689341378,
       "rank": 75,
       "percentile": 24.5
     },
     {
       "ticker": "EDV.AX",
       "name": "Endeavour Group Limited",
-      "tsrPct": -10.812919308786483,
+      "tsrPct": -10.223835157334804,
       "rank": 76,
       "percentile": 23.5
     },
     {
       "ticker": "SGP.AX",
       "name": "Stockland",
-      "tsrPct": -13.303061139623662,
+      "tsrPct": -12.591452361117572,
       "rank": 77,
       "percentile": 22.4
     },
     {
       "ticker": "CSL.AX",
       "name": "CSL Limited",
-      "tsrPct": -13.889759020958959,
+      "tsrPct": -12.834062420252668,
       "rank": 78,
       "percentile": 21.4
     },
     {
-      "ticker": "GMG.AX",
-      "name": "Goodman Group",
-      "tsrPct": -17.30575968943906,
+      "ticker": "SHL.AX",
+      "name": "Sonic Healthcare Limited",
+      "tsrPct": -15.554527773230465,
       "rank": 79,
       "percentile": 20.4
     },
     {
-      "ticker": "PNI.AX",
-      "name": "Pinnacle Investment Management Group Limited",
-      "tsrPct": -18.422493498668903,
+      "ticker": "GMG.AX",
+      "name": "Goodman Group",
+      "tsrPct": -16.24532385283389,
       "rank": 80,
       "percentile": 19.4
     },
     {
-      "ticker": "SHL.AX",
-      "name": "Sonic Healthcare Limited",
-      "tsrPct": -18.545260714684286,
+      "ticker": "ALX.AX",
+      "name": "Atlas Arteria Limited",
+      "tsrPct": -17.85213582731536,
       "rank": 81,
       "percentile": 18.4
     },
     {
-      "ticker": "ALX.AX",
-      "name": "Atlas Arteria Limited",
-      "tsrPct": -18.790050825065883,
+      "ticker": "PNI.AX",
+      "name": "Pinnacle Investment Management Group Limited",
+      "tsrPct": -18.50656920418343,
       "rank": 82,
       "percentile": 17.3
     },
     {
       "ticker": "TNE.AX",
       "name": "Technology One Limited",
-      "tsrPct": -19.482399948800023,
+      "tsrPct": -19.190887469638575,
       "rank": 83,
       "percentile": 16.3
     },
     {
       "ticker": "WOR.AX",
       "name": "Worley Limited",
-      "tsrPct": -19.75629190345626,
+      "tsrPct": -19.587531865963513,
       "rank": 84,
       "percentile": 15.3
     },
     {
       "ticker": "TWE.AX",
       "name": "Treasury Wine Estates Limited",
-      "tsrPct": -20.53843530790962,
+      "tsrPct": -19.76078557988169,
       "rank": 85,
       "percentile": 14.3
     },
     {
       "ticker": "SGH.AX",
       "name": "SGH Limited",
-      "tsrPct": -21.291148353759393,
+      "tsrPct": -21.164567067329966,
       "rank": 86,
       "percentile": 13.3
     },
     {
-      "ticker": "CAR.AX",
-      "name": "CAR Group Limited",
-      "tsrPct": -27.43918259682242,
+      "ticker": "JBH.AX",
+      "name": "JB Hi-Fi Limited",
+      "tsrPct": -26.386042400442168,
       "rank": 87,
       "percentile": 12.2
     },
     {
-      "ticker": "REA.AX",
-      "name": "REA Group Limited",
-      "tsrPct": -27.747959206648463,
+      "ticker": "CAR.AX",
+      "name": "CAR Group Limited",
+      "tsrPct": -26.433136672911107,
       "rank": 88,
       "percentile": 11.2
     },
     {
-      "ticker": "JBH.AX",
-      "name": "JB Hi-Fi Limited",
-      "tsrPct": -27.907281867743848,
+      "ticker": "REA.AX",
+      "name": "REA Group Limited",
+      "tsrPct": -27.351023989646173,
       "rank": 89,
       "percentile": 10.2
     },
     {
-      "ticker": "PME.AX",
-      "name": "Pro Medicus Limited",
-      "tsrPct": -28.18546150970953,
+      "ticker": "IEL.AX",
+      "name": "IDP Education Limited",
+      "tsrPct": -27.93026416832578,
       "rank": 90,
       "percentile": 9.2
     },
     {
-      "ticker": "IEL.AX",
-      "name": "IDP Education Limited",
-      "tsrPct": -31.813320561475066,
+      "ticker": "PME.AX",
+      "name": "Pro Medicus Limited",
+      "tsrPct": -27.9808300837475,
       "rank": 91,
       "percentile": 8.2
     },
     {
-      "ticker": "360.AX",
-      "name": "Life360, Inc.",
-      "tsrPct": -34.92384007935184,
+      "ticker": "NXT.AX",
+      "name": "NEXTDC Limited",
+      "tsrPct": -33.48543982511764,
       "rank": 92,
       "percentile": 7.1
     },
     {
-      "ticker": "SEK.AX",
-      "name": "SEEK Limited",
-      "tsrPct": -39.92253626324834,
+      "ticker": "360.AX",
+      "name": "Life360, Inc.",
+      "tsrPct": -35.57831066647067,
       "rank": 93,
       "percentile": 6.1
     },
     {
-      "ticker": "NXT.AX",
-      "name": "NEXTDC Limited",
-      "tsrPct": -40.01829959979507,
+      "ticker": "SEK.AX",
+      "name": "SEEK Limited",
+      "tsrPct": -40.63189456376632,
       "rank": 94,
       "percentile": 5.1
     },
     {
       "ticker": "COH.AX",
       "name": "Cochlear Limited",
-      "tsrPct": -46.49024688415649,
+      "tsrPct": -45.32943946778665,
       "rank": 95,
       "percentile": 4.1
     },
     {
       "ticker": "TLX.AX",
       "name": "Telix Pharmaceuticals Limited",
-      "tsrPct": -47.4864284726536,
+      "tsrPct": -46.86892261556935,
       "rank": 96,
       "percentile": 3.1
     },
     {
-      "ticker": "LLC.AX",
-      "name": "Lendlease Group",
-      "tsrPct": -57.81359902420707,
+      "ticker": "WTC.AX",
+      "name": "WiseTech Global Limited",
+      "tsrPct": -56.14596933358691,
       "rank": 97,
       "percentile": 2.0
     },
     {
-      "ticker": "WTC.AX",
-      "name": "WiseTech Global Limited",
-      "tsrPct": -58.41533405981956,
+      "ticker": "XRO.AX",
+      "name": "Xero Limited",
+      "tsrPct": -60.318895859543616,
       "rank": 98,
       "percentile": 1.0
     },
     {
-      "ticker": "XRO.AX",
-      "name": "Xero Limited",
-      "tsrPct": -61.443200601283124,
+      "ticker": "LLC.AX",
+      "name": "Lendlease Group",
+      "tsrPct": -62.55807172101178,
       "rank": 99,
       "percentile": 0.0
     }

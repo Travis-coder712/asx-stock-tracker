@@ -620,9 +620,39 @@
     },
     {
       "date": "2026-11-23",
-      "price": 9.0,
+      "price": 8.930000305175781,
       "cumulativeDiv": 0.26,
-      "tsrPct": 10.54
+      "tsrPct": 9.68
+    },
+    {
+      "date": "2026-11-24",
+      "price": 9.020000457763672,
+      "cumulativeDiv": 0.26,
+      "tsrPct": 10.79
+    },
+    {
+      "date": "2026-11-25",
+      "price": 9.109999656677246,
+      "cumulativeDiv": 0.26,
+      "tsrPct": 11.9
+    },
+    {
+      "date": "2026-11-26",
+      "price": 9.130000114440918,
+      "cumulativeDiv": 0.26,
+      "tsrPct": 12.14
+    },
+    {
+      "date": "2026-11-27",
+      "price": 9.050000190734863,
+      "cumulativeDiv": 0.26,
+      "tsrPct": 11.16
+    },
+    {
+      "date": "2026-11-30",
+      "price": 9.015000343322754,
+      "cumulativeDiv": 0.26,
+      "tsrPct": 10.73
     }
   ],
   "STW.AX": [
@@ -1243,6 +1273,36 @@
       "price": 77.04000091552734,
       "cumulativeDiv": 0.9456,
       "tsrPct": 0.09
+    },
+    {
+      "date": "2026-11-23",
+      "price": 76.80000305175781,
+      "cumulativeDiv": 0.9456,
+      "tsrPct": -0.22
+    },
+    {
+      "date": "2026-11-24",
+      "price": 78.27999877929688,
+      "cumulativeDiv": 0.9456,
+      "tsrPct": 1.7
+    },
+    {
+      "date": "2026-11-25",
+      "price": 77.9000015258789,
+      "cumulativeDiv": 0.9456,
+      "tsrPct": 1.21
+    },
+    {
+      "date": "2026-11-26",
+      "price": 78.58999633789062,
+      "cumulativeDiv": 0.9456,
+      "tsrPct": 2.1
+    },
+    {
+      "date": "2026-11-27",
+      "price": 79.20999908447266,
+      "cumulativeDiv": 0.9456,
+      "tsrPct": 2.91
     }
   ],
   "^ATOI": [
@@ -1866,9 +1926,39 @@
     },
     {
       "date": "2026-11-23",
-      "price": 7268.2998046875,
+      "price": 7253.10009765625,
       "cumulativeDiv": 0.0,
-      "tsrPct": -0.62
+      "tsrPct": -0.83
+    },
+    {
+      "date": "2026-11-24",
+      "price": 7383.2998046875,
+      "cumulativeDiv": 0.0,
+      "tsrPct": 0.95
+    },
+    {
+      "date": "2026-11-25",
+      "price": 7357.5,
+      "cumulativeDiv": 0.0,
+      "tsrPct": 0.59
+    },
+    {
+      "date": "2026-11-26",
+      "price": 7416.89990234375,
+      "cumulativeDiv": 0.0,
+      "tsrPct": 1.41
+    },
+    {
+      "date": "2026-11-27",
+      "price": 7472.7001953125,
+      "cumulativeDiv": 0.0,
+      "tsrPct": 2.17
+    },
+    {
+      "date": "2026-11-30",
+      "price": 7551.7998046875,
+      "cumulativeDiv": 0.0,
+      "tsrPct": 3.25
     }
   ]
 }

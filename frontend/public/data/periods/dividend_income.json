@@ -21,7 +21,7 @@
         {
           "ticker": "SGP.AX",
           "name": "Stockland",
-          "shares": 129.8081,
+          "shares": 129.8082,
           "buyPrice": 3.85,
           "buyDate": "2024-01-02",
           "rationale": ""
@@ -185,7 +185,7 @@
         {
           "date": "2024-01-29",
           "totalValue": 4990.04,
-          "dailyReturn": 0.5735
+          "dailyReturn": 0.5734
         },
         {
           "date": "2024-01-30",
@@ -349,7 +349,7 @@
         },
         {
           "date": "2024-03-14",
-          "totalValue": 5218.33,
+          "totalValue": 5218.34,
           "dailyReturn": -0.0548
         },
         {
@@ -425,7 +425,7 @@
         {
           "date": "2024-04-08",
           "totalValue": 5298.96,
-          "dailyReturn": 0.8822
+          "dailyReturn": 0.8821
         },
         {
           "date": "2024-04-09",
@@ -584,7 +584,7 @@
         },
         {
           "date": "2024-05-23",
-          "totalValue": 5132.41,
+          "totalValue": 5132.42,
           "dailyReturn": -0.1751
         },
         {
@@ -634,7 +634,7 @@
         },
         {
           "date": "2024-06-06",
-          "totalValue": 5141.35,
+          "totalValue": 5141.36,
           "dailyReturn": 0.5139
         },
         {
@@ -679,7 +679,7 @@
         },
         {
           "date": "2024-06-20",
-          "totalValue": 5090.12,
+          "totalValue": 5090.13,
           "dailyReturn": 0.2609
         },
         {
@@ -891,7 +891,7 @@
         {
           "date": "2024-07-23",
           "totalValue": 5205.11,
-          "dailyReturn": 0.7818
+          "dailyReturn": 0.7819
         },
         {
           "date": "2024-07-24",
@@ -956,7 +956,7 @@
         {
           "date": "2024-08-09",
           "totalValue": 5119.08,
-          "dailyReturn": 1.6994
+          "dailyReturn": 1.6995
         },
         {
           "date": "2024-08-12",
@@ -971,7 +971,7 @@
         {
           "date": "2024-08-14",
           "totalValue": 5215.61,
-          "dailyReturn": 0.5255
+          "dailyReturn": 0.5256
         },
         {
           "date": "2024-08-15",
@@ -1031,7 +1031,7 @@
         {
           "date": "2024-08-30",
           "totalValue": 5462.78,
-          "dailyReturn": 0.1192
+          "dailyReturn": 0.1193
         },
         {
           "date": "2024-09-02",
@@ -1051,7 +1051,7 @@
         {
           "date": "2024-09-05",
           "totalValue": 5469.78,
-          "dailyReturn": 1.0455
+          "dailyReturn": 1.0456
         },
         {
           "date": "2024-09-06",
@@ -1121,7 +1121,7 @@
         {
           "date": "2024-09-25",
           "totalValue": 5592.46,
-          "dailyReturn": 0.1794
+          "dailyReturn": 0.1793
         },
         {
           "date": "2024-09-26",
@@ -1151,7 +1151,7 @@
         {
           "date": "2024-10-03",
           "totalValue": 5617.28,
-          "dailyReturn": 0.1168
+          "dailyReturn": 0.1169
         },
         {
           "date": "2024-10-04",
@@ -1296,7 +1296,7 @@
         {
           "date": "2024-11-13",
           "totalValue": 5581.92,
-          "dailyReturn": -0.1382
+          "dailyReturn": -0.1381
         },
         {
           "date": "2024-11-14",
@@ -1415,13 +1415,13 @@
         },
         {
           "date": "2024-12-17",
-          "totalValue": 5689.47,
+          "totalValue": 5689.46,
           "dailyReturn": 0.9078
         },
         {
           "date": "2024-12-18",
           "totalValue": 5708.99,
-          "dailyReturn": 0.3431
+          "dailyReturn": 0.3432
         },
         {
           "date": "2024-12-19",
@@ -1582,7 +1582,7 @@
         {
           "date": "2025-01-09",
           "totalValue": 5641.96,
-          "dailyReturn": -0.0672
+          "dailyReturn": -0.0673
         },
         {
           "date": "2025-01-10",
@@ -2102,7 +2102,7 @@
         {
           "date": "2025-06-11",
           "totalValue": 6148.88,
-          "dailyReturn": 0.9007
+          "dailyReturn": 0.9008
         },
         {
           "date": "2025-06-12",
@@ -2353,7 +2353,7 @@
         {
           "date": "2025-07-24",
           "totalValue": 6321.35,
-          "dailyReturn": -0.1292
+          "dailyReturn": -0.1293
         },
         {
           "date": "2025-07-25",
@@ -2422,7 +2422,7 @@
         },
         {
           "date": "2025-08-13",
-          "totalValue": 6589.97,
+          "totalValue": 6589.98,
           "dailyReturn": 1.0543
         },
         {
@@ -2637,7 +2637,7 @@
         },
         {
           "date": "2025-10-13",
-          "totalValue": 6751.51,
+          "totalValue": 6751.5,
           "dailyReturn": -0.8139
         },
         {
@@ -2708,7 +2708,7 @@
         {
           "date": "2025-10-31",
           "totalValue": 6668.65,
-          "dailyReturn": -0.7991
+          "dailyReturn": -0.799
         },
         {
           "date": "2025-11-03",
@@ -2798,7 +2798,7 @@
         {
           "date": "2025-11-26",
           "totalValue": 6551.29,
-          "dailyReturn": 0.464
+          "dailyReturn": 0.4639
         },
         {
           "date": "2025-11-27",
@@ -3124,7 +3124,7 @@
         {
           "date": "2026-02-04",
           "totalValue": 6251.3,
-          "dailyReturn": 0.0031
+          "dailyReturn": 0.003
         },
         {
           "date": "2026-02-05",
@@ -3670,6 +3670,14 @@
           "rationale": ""
         },
         {
+          "ticker": "VEA.AX",
+          "name": "Viva Energy Group Limited",
+          "shares": 277.733,
+          "buyPrice": 2.01,
+          "buyDate": "2026-07-01",
+          "rationale": ""
+        },
+        {
           "ticker": "RGN.AX",
           "name": "Region Group",
           "shares": 241.3147,
@@ -3678,10 +3686,10 @@
           "rationale": ""
         },
         {
-          "ticker": "VEA.AX",
-          "name": "Viva Energy Group Limited",
-          "shares": 277.733,
-          "buyPrice": 2.01,
+          "ticker": "MTS.AX",
+          "name": "Metcash Limited",
+          "shares": 194.3168,
+          "buyPrice": 2.87,
           "buyDate": "2026-07-01",
           "rationale": ""
         },
@@ -3702,14 +3710,6 @@
           "rationale": ""
         },
         {
-          "ticker": "MTS.AX",
-          "name": "Metcash Limited",
-          "shares": 194.3168,
-          "buyPrice": 2.87,
-          "buyDate": "2026-07-01",
-          "rationale": ""
-        },
-        {
           "ticker": "WDS.AX",
           "name": "Woodside Energy Group Ltd",
           "shares": 20.1115,
@@ -3718,10 +3718,10 @@
           "rationale": ""
         },
         {
-          "ticker": "RRL.AX",
-          "name": "Regis Resources Limited",
-          "shares": 95.5649,
-          "buyPrice": 5.83,
+          "ticker": "SCG.AX",
+          "name": "Scentre Group",
+          "shares": 148.3112,
+          "buyPrice": 3.76,
           "buyDate": "2026-07-01",
           "rationale": ""
         }
@@ -3734,525 +3734,550 @@
         },
         {
           "date": "2026-07-02",
-          "totalValue": 5580.2,
-          "dailyReturn": 0.1045
+          "totalValue": 5561.87,
+          "dailyReturn": -0.2243
         },
         {
           "date": "2026-07-03",
-          "totalValue": 5655.5,
-          "dailyReturn": 1.3495
+          "totalValue": 5599.25,
+          "dailyReturn": 0.6721
         },
         {
           "date": "2026-07-06",
-          "totalValue": 5668.56,
-          "dailyReturn": 0.231
+          "totalValue": 5611.58,
+          "dailyReturn": 0.2202
         },
         {
           "date": "2026-07-07",
-          "totalValue": 5658.53,
-          "dailyReturn": -0.1769
+          "totalValue": 5591.32,
+          "dailyReturn": -0.3611
         },
         {
           "date": "2026-07-08",
-          "totalValue": 5750.84,
-          "dailyReturn": 1.6313
+          "totalValue": 5719.66,
+          "dailyReturn": 2.2954
         },
         {
           "date": "2026-07-09",
-          "totalValue": 5753.5,
-          "dailyReturn": 0.0463
+          "totalValue": 5720.88,
+          "dailyReturn": 0.0213
         },
         {
           "date": "2026-07-10",
-          "totalValue": 5771.0,
-          "dailyReturn": 0.3042
+          "totalValue": 5725.01,
+          "dailyReturn": 0.0722
         },
         {
           "date": "2026-07-13",
-          "totalValue": 5813.86,
-          "dailyReturn": 0.7427
+          "totalValue": 5774.91,
+          "dailyReturn": 0.8716
         },
         {
           "date": "2026-07-14",
-          "totalValue": 5858.89,
-          "dailyReturn": 0.7745
+          "totalValue": 5802.03,
+          "dailyReturn": 0.4696
         },
         {
           "date": "2026-07-15",
-          "totalValue": 5789.23,
-          "dailyReturn": -1.1889
+          "totalValue": 5768.41,
+          "dailyReturn": -0.5795
         },
         {
           "date": "2026-07-16",
-          "totalValue": 5787.42,
-          "dailyReturn": -0.0313
+          "totalValue": 5777.88,
+          "dailyReturn": 0.1643
         },
         {
           "date": "2026-07-17",
-          "totalValue": 5818.36,
-          "dailyReturn": 0.5346
+          "totalValue": 5861.64,
+          "dailyReturn": 1.4496
         },
         {
           "date": "2026-07-20",
-          "totalValue": 5861.32,
-          "dailyReturn": 0.7383
+          "totalValue": 5908.01,
+          "dailyReturn": 0.7911
         },
         {
           "date": "2026-07-21",
-          "totalValue": 5892.69,
-          "dailyReturn": 0.5351
+          "totalValue": 5916.07,
+          "dailyReturn": 0.1364
         },
         {
           "date": "2026-07-22",
-          "totalValue": 5931.55,
-          "dailyReturn": 0.6595
+          "totalValue": 5909.89,
+          "dailyReturn": -0.1044
         },
         {
           "date": "2026-07-23",
-          "totalValue": 5937.97,
-          "dailyReturn": 0.1083
+          "totalValue": 5916.51,
+          "dailyReturn": 0.112
         },
         {
           "date": "2026-07-24",
-          "totalValue": 5919.59,
-          "dailyReturn": -0.3096
+          "totalValue": 5926.31,
+          "dailyReturn": 0.1656
         },
         {
           "date": "2026-07-27",
-          "totalValue": 5911.72,
-          "dailyReturn": -0.1329
+          "totalValue": 5901.67,
+          "dailyReturn": -0.4159
         },
         {
           "date": "2026-07-28",
-          "totalValue": 6069.82,
-          "dailyReturn": 2.6743
+          "totalValue": 6069.38,
+          "dailyReturn": 2.8419
         },
         {
           "date": "2026-07-29",
-          "totalValue": 6193.18,
-          "dailyReturn": 2.0324
+          "totalValue": 6187.15,
+          "dailyReturn": 1.9404
         },
         {
           "date": "2026-07-30",
-          "totalValue": 6134.03,
-          "dailyReturn": -0.9551
+          "totalValue": 6147.8,
+          "dailyReturn": -0.6361
         },
         {
           "date": "2026-07-31",
-          "totalValue": 6158.21,
-          "dailyReturn": 0.3941
+          "totalValue": 6158.09,
+          "dailyReturn": 0.1674
         },
         {
           "date": "2026-08-03",
-          "totalValue": 6161.32,
-          "dailyReturn": 0.0505
+          "totalValue": 6157.05,
+          "dailyReturn": -0.0168
         },
         {
           "date": "2026-08-04",
-          "totalValue": 6152.6,
-          "dailyReturn": -0.1415
+          "totalValue": 6148.64,
+          "dailyReturn": -0.1367
         },
         {
           "date": "2026-08-05",
-          "totalValue": 6138.37,
-          "dailyReturn": -0.2313
+          "totalValue": 6090.08,
+          "dailyReturn": -0.9524
         },
         {
           "date": "2026-08-06",
-          "totalValue": 6192.24,
-          "dailyReturn": 0.8775
+          "totalValue": 6104.08,
+          "dailyReturn": 0.2299
         },
         {
           "date": "2026-08-07",
-          "totalValue": 6227.76,
-          "dailyReturn": 0.5737
+          "totalValue": 6124.47,
+          "dailyReturn": 0.3341
         },
         {
           "date": "2026-08-10",
-          "totalValue": 6225.04,
-          "dailyReturn": -0.0436
+          "totalValue": 6106.32,
+          "dailyReturn": -0.2963
         },
         {
           "date": "2026-08-11",
-          "totalValue": 6293.23,
-          "dailyReturn": 1.0954
+          "totalValue": 6171.61,
+          "dailyReturn": 1.0693
         },
         {
           "date": "2026-08-12",
-          "totalValue": 6293.95,
-          "dailyReturn": 0.0115
+          "totalValue": 6157.54,
+          "dailyReturn": -0.228
         },
         {
           "date": "2026-08-13",
-          "totalValue": 6272.75,
-          "dailyReturn": -0.3369
+          "totalValue": 6137.58,
+          "dailyReturn": -0.3241
         },
         {
           "date": "2026-08-14",
-          "totalValue": 6271.65,
-          "dailyReturn": -0.0174
+          "totalValue": 6145.64,
+          "dailyReturn": 0.1313
         },
         {
           "date": "2026-08-17",
-          "totalValue": 6226.75,
-          "dailyReturn": -0.7159
+          "totalValue": 6075.79,
+          "dailyReturn": -1.1367
         },
         {
           "date": "2026-08-18",
-          "totalValue": 6225.7,
-          "dailyReturn": -0.0169
+          "totalValue": 6073.68,
+          "dailyReturn": -0.0347
         },
         {
           "date": "2026-08-19",
-          "totalValue": 6301.31,
-          "dailyReturn": 1.2144
+          "totalValue": 6149.49,
+          "dailyReturn": 1.2482
         },
         {
           "date": "2026-08-20",
-          "totalValue": 6369.52,
-          "dailyReturn": 1.0825
+          "totalValue": 6142.19,
+          "dailyReturn": -0.1186
         },
         {
           "date": "2026-08-21",
-          "totalValue": 6371.92,
-          "dailyReturn": 0.0377
+          "totalValue": 6123.87,
+          "dailyReturn": -0.2983
         },
         {
           "date": "2026-08-24",
-          "totalValue": 6409.48,
-          "dailyReturn": 0.5895
+          "totalValue": 6163.3,
+          "dailyReturn": 0.6438
         },
         {
           "date": "2026-08-25",
-          "totalValue": 6403.1,
-          "dailyReturn": -0.0995
+          "totalValue": 6140.78,
+          "dailyReturn": -0.3654
         },
         {
           "date": "2026-08-26",
-          "totalValue": 6427.26,
-          "dailyReturn": 0.3772
+          "totalValue": 6159.68,
+          "dailyReturn": 0.3078
         },
         {
           "date": "2026-08-27",
-          "totalValue": 6344.66,
-          "dailyReturn": -1.2852
+          "totalValue": 6081.78,
+          "dailyReturn": -1.2646
         },
         {
           "date": "2026-08-28",
-          "totalValue": 6323.61,
-          "dailyReturn": -0.3317
+          "totalValue": 6043.07,
+          "dailyReturn": -0.6366
         },
         {
           "date": "2026-08-31",
-          "totalValue": 6337.41,
-          "dailyReturn": 0.2183
+          "totalValue": 6096.15,
+          "dailyReturn": 0.8784
         },
         {
           "date": "2026-09-01",
-          "totalValue": 6421.57,
-          "dailyReturn": 1.3279
+          "totalValue": 6167.64,
+          "dailyReturn": 1.1726
         },
         {
           "date": "2026-09-02",
-          "totalValue": 6392.41,
-          "dailyReturn": -0.454
+          "totalValue": 6160.85,
+          "dailyReturn": -0.11
         },
         {
           "date": "2026-09-03",
-          "totalValue": 6405.73,
-          "dailyReturn": 0.2084
+          "totalValue": 6150.87,
+          "dailyReturn": -0.1621
         },
         {
           "date": "2026-09-04",
-          "totalValue": 6394.04,
-          "dailyReturn": -0.1825
+          "totalValue": 6131.55,
+          "dailyReturn": -0.3141
         },
         {
           "date": "2026-09-07",
-          "totalValue": 6378.1,
-          "dailyReturn": -0.2493
+          "totalValue": 6130.53,
+          "dailyReturn": -0.0167
         },
         {
           "date": "2026-09-08",
-          "totalValue": 6372.63,
-          "dailyReturn": -0.0858
+          "totalValue": 6129.38,
+          "dailyReturn": -0.0187
         },
         {
           "date": "2026-09-09",
-          "totalValue": 6355.6,
-          "dailyReturn": -0.2673
+          "totalValue": 6114.42,
+          "dailyReturn": -0.244
         },
         {
           "date": "2026-09-10",
-          "totalValue": 6302.59,
-          "dailyReturn": -0.8341
+          "totalValue": 6056.01,
+          "dailyReturn": -0.9554
         },
         {
           "date": "2026-09-11",
-          "totalValue": 6253.41,
-          "dailyReturn": -0.7803
+          "totalValue": 6028.81,
+          "dailyReturn": -0.4491
         },
         {
           "date": "2026-09-14",
-          "totalValue": 6316.57,
-          "dailyReturn": 1.01
+          "totalValue": 6094.51,
+          "dailyReturn": 1.0897
         },
         {
           "date": "2026-09-15",
-          "totalValue": 6277.53,
-          "dailyReturn": -0.6181
+          "totalValue": 6072.14,
+          "dailyReturn": -0.367
         },
         {
           "date": "2026-09-16",
-          "totalValue": 6333.92,
-          "dailyReturn": 0.8983
+          "totalValue": 6115.05,
+          "dailyReturn": 0.7067
         },
         {
           "date": "2026-09-17",
-          "totalValue": 6322.8,
-          "dailyReturn": -0.1755
+          "totalValue": 6119.42,
+          "dailyReturn": 0.0715
         },
         {
           "date": "2026-09-18",
-          "totalValue": 6306.25,
-          "dailyReturn": -0.2617
+          "totalValue": 6071.04,
+          "dailyReturn": -0.7906
         },
         {
           "date": "2026-09-21",
-          "totalValue": 6339.98,
-          "dailyReturn": 0.5348
+          "totalValue": 6110.07,
+          "dailyReturn": 0.6429
         },
         {
           "date": "2026-09-22",
-          "totalValue": 6360.15,
-          "dailyReturn": 0.3182
+          "totalValue": 6123.98,
+          "dailyReturn": 0.2277
         },
         {
           "date": "2026-09-23",
-          "totalValue": 6340.09,
-          "dailyReturn": -0.3155
+          "totalValue": 6089.58,
+          "dailyReturn": -0.5617
         },
         {
           "date": "2026-09-24",
-          "totalValue": 6314.6,
-          "dailyReturn": -0.402
+          "totalValue": 6078.66,
+          "dailyReturn": -0.1794
         },
         {
           "date": "2026-09-25",
-          "totalValue": 6271.69,
-          "dailyReturn": -0.6795
+          "totalValue": 6035.22,
+          "dailyReturn": -0.7145
         },
         {
           "date": "2026-09-28",
-          "totalValue": 6267.78,
-          "dailyReturn": -0.0624
+          "totalValue": 6062.52,
+          "dailyReturn": 0.4523
         },
         {
           "date": "2026-09-29",
-          "totalValue": 6260.88,
-          "dailyReturn": -0.1101
+          "totalValue": 6051.8,
+          "dailyReturn": -0.1769
         },
         {
           "date": "2026-09-30",
-          "totalValue": 6363.02,
-          "dailyReturn": 1.6314
+          "totalValue": 6173.98,
+          "dailyReturn": 2.0189
         },
         {
           "date": "2026-10-01",
-          "totalValue": 6223.75,
-          "dailyReturn": -2.1888
+          "totalValue": 6043.34,
+          "dailyReturn": -2.116
         },
         {
           "date": "2026-10-02",
-          "totalValue": 6276.56,
-          "dailyReturn": 0.8485
+          "totalValue": 6074.82,
+          "dailyReturn": 0.521
         },
         {
           "date": "2026-10-05",
-          "totalValue": 6193.55,
-          "dailyReturn": -1.3226
+          "totalValue": 5997.34,
+          "dailyReturn": -1.2754
         },
         {
           "date": "2026-10-06",
-          "totalValue": 6286.28,
-          "dailyReturn": 1.4972
+          "totalValue": 6103.42,
+          "dailyReturn": 1.7688
         },
         {
           "date": "2026-10-07",
-          "totalValue": 6300.83,
-          "dailyReturn": 0.2315
+          "totalValue": 6130.07,
+          "dailyReturn": 0.4365
         },
         {
           "date": "2026-10-08",
-          "totalValue": 6345.31,
-          "dailyReturn": 0.7059
+          "totalValue": 6177.94,
+          "dailyReturn": 0.7809
         },
         {
           "date": "2026-10-09",
-          "totalValue": 6383.92,
-          "dailyReturn": 0.6085
+          "totalValue": 6207.52,
+          "dailyReturn": 0.4789
         },
         {
           "date": "2026-10-12",
-          "totalValue": 6339.21,
-          "dailyReturn": -0.7003
+          "totalValue": 6160.71,
+          "dailyReturn": -0.7542
         },
         {
           "date": "2026-10-13",
-          "totalValue": 6394.47,
-          "dailyReturn": 0.8717
+          "totalValue": 6226.9,
+          "dailyReturn": 1.0745
         },
         {
           "date": "2026-10-14",
-          "totalValue": 6381.01,
-          "dailyReturn": -0.2105
+          "totalValue": 6208.14,
+          "dailyReturn": -0.3013
         },
         {
           "date": "2026-10-15",
-          "totalValue": 6393.85,
-          "dailyReturn": 0.2013
+          "totalValue": 6252.39,
+          "dailyReturn": 0.7128
         },
         {
           "date": "2026-10-16",
-          "totalValue": 6375.54,
-          "dailyReturn": -0.2864
+          "totalValue": 6205.73,
+          "dailyReturn": -0.7462
         },
         {
           "date": "2026-10-19",
-          "totalValue": 6346.82,
-          "dailyReturn": -0.4504
+          "totalValue": 6189.97,
+          "dailyReturn": -0.254
         },
         {
           "date": "2026-10-20",
-          "totalValue": 6271.3,
-          "dailyReturn": -1.19
+          "totalValue": 6131.32,
+          "dailyReturn": -0.9475
         },
         {
           "date": "2026-10-21",
-          "totalValue": 6270.84,
-          "dailyReturn": -0.0074
+          "totalValue": 6148.06,
+          "dailyReturn": 0.273
         },
         {
           "date": "2026-10-22",
-          "totalValue": 6192.82,
-          "dailyReturn": -1.244
+          "totalValue": 6099.24,
+          "dailyReturn": -0.794
         },
         {
           "date": "2026-10-23",
-          "totalValue": 6181.64,
-          "dailyReturn": -0.1806
+          "totalValue": 6127.01,
+          "dailyReturn": 0.4552
         },
         {
           "date": "2026-10-26",
-          "totalValue": 6238.34,
-          "dailyReturn": 0.9172
+          "totalValue": 6157.91,
+          "dailyReturn": 0.5043
         },
         {
           "date": "2026-10-27",
-          "totalValue": 6239.9,
-          "dailyReturn": 0.0251
+          "totalValue": 6156.08,
+          "dailyReturn": -0.0297
         },
         {
           "date": "2026-10-28",
-          "totalValue": 6146.85,
-          "dailyReturn": -1.4912
+          "totalValue": 6043.81,
+          "dailyReturn": -1.8236
         },
         {
           "date": "2026-10-29",
-          "totalValue": 6186.87,
-          "dailyReturn": 0.651
+          "totalValue": 6092.63,
+          "dailyReturn": 0.8077
         },
         {
           "date": "2026-10-30",
-          "totalValue": 6218.77,
-          "dailyReturn": 0.5157
+          "totalValue": 6150.97,
+          "dailyReturn": 0.9575
         },
         {
           "date": "2026-11-02",
-          "totalValue": 6236.46,
-          "dailyReturn": 0.2844
+          "totalValue": 6172.27,
+          "dailyReturn": 0.3464
         },
         {
           "date": "2026-11-03",
-          "totalValue": 6203.99,
-          "dailyReturn": -0.5206
+          "totalValue": 6161.0,
+          "dailyReturn": -0.1827
         },
         {
           "date": "2026-11-04",
-          "totalValue": 6233.86,
-          "dailyReturn": 0.4815
+          "totalValue": 6189.19,
+          "dailyReturn": 0.4575
         },
         {
           "date": "2026-11-05",
-          "totalValue": 6281.78,
-          "dailyReturn": 0.7686
+          "totalValue": 6159.17,
+          "dailyReturn": -0.485
         },
         {
           "date": "2026-11-06",
-          "totalValue": 6261.28,
-          "dailyReturn": -0.3263
+          "totalValue": 6163.09,
+          "dailyReturn": 0.0637
         },
         {
           "date": "2026-11-09",
-          "totalValue": 6225.65,
-          "dailyReturn": -0.569
+          "totalValue": 6078.89,
+          "dailyReturn": -1.3663
         },
         {
           "date": "2026-11-10",
-          "totalValue": 6314.69,
-          "dailyReturn": 1.4302
+          "totalValue": 6171.52,
+          "dailyReturn": 1.5239
         },
         {
           "date": "2026-11-11",
-          "totalValue": 6366.37,
-          "dailyReturn": 0.8183
+          "totalValue": 6217.03,
+          "dailyReturn": 0.7374
         },
         {
           "date": "2026-11-12",
-          "totalValue": 6335.06,
-          "dailyReturn": -0.4917
+          "totalValue": 6211.63,
+          "dailyReturn": -0.0869
         },
         {
           "date": "2026-11-13",
-          "totalValue": 6318.66,
-          "dailyReturn": -0.2589
+          "totalValue": 6205.21,
+          "dailyReturn": -0.1033
         },
         {
           "date": "2026-11-16",
-          "totalValue": 6340.99,
-          "dailyReturn": 0.3534
+          "totalValue": 6239.63,
+          "dailyReturn": 0.5547
         },
         {
           "date": "2026-11-17",
-          "totalValue": 6346.66,
-          "dailyReturn": 0.0895
+          "totalValue": 6234.27,
+          "dailyReturn": -0.086
         },
         {
           "date": "2026-11-18",
-          "totalValue": 6276.7,
-          "dailyReturn": -1.1024
+          "totalValue": 6188.09,
+          "dailyReturn": -0.7406
         },
         {
           "date": "2026-11-19",
-          "totalValue": 6214.4,
-          "dailyReturn": -0.9926
+          "totalValue": 6162.21,
+          "dailyReturn": -0.4183
         },
         {
           "date": "2026-11-20",
-          "totalValue": 6066.87,
-          "dailyReturn": -2.374
+          "totalValue": 6044.93,
+          "dailyReturn": -1.9032
         },
         {
           "date": "2026-11-23",
-          "totalValue": 6079.1,
-          "dailyReturn": 0.2017
+          "totalValue": 5982.35,
+          "dailyReturn": -1.0353
+        },
+        {
+          "date": "2026-11-24",
+          "totalValue": 6027.12,
+          "dailyReturn": 0.7484
+        },
+        {
+          "date": "2026-11-25",
+          "totalValue": 6025.75,
+          "dailyReturn": -0.0228
+        },
+        {
+          "date": "2026-11-26",
+          "totalValue": 6016.99,
+          "dailyReturn": -0.1453
+        },
+        {
+          "date": "2026-11-27",
+          "totalValue": 6070.11,
+          "dailyReturn": 0.8829
+        },
+        {
+          "date": "2026-11-30",
+          "totalValue": 6084.4,
+          "dailyReturn": 0.2353
         }
       ],
-      "endValue": 6079.1,
+      "endValue": 6084.4,
       "returnPct": 9.1,
-      "cumulativeReturn": 21.6
+      "cumulativeReturn": 21.7
     }
   ],
-  "finalValue": 6079.1,
-  "totalReturn": 21.6
+  "finalValue": 6084.4,
+  "totalReturn": 21.7
 }
