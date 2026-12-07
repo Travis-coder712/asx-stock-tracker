@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-07",
   "periods": {
     "2023-07-01": {
       "fy": "FY24",
@@ -53,11 +53,11 @@
         }
       ],
       "targets": {
-        "currentPrice": 9.02,
+        "currentPrice": 9.18,
         "tsr50": 33.4,
-        "tsr75": 74.6,
-        "price50": 11.44,
-        "price75": 14.97
+        "tsr75": 73.5,
+        "price50": 11.43,
+        "price75": 14.87
       },
       "series": [
         {
@@ -389,11 +389,19 @@
           "ranked": 91
         },
         {
-          "date": "2026-11-30",
-          "price": 9.02,
-          "tsr": 5.7,
+          "date": "2026-12-01",
+          "price": 9.18,
+          "tsr": 5.8,
           "pct": 31.1,
           "rank": 63,
+          "ranked": 91
+        },
+        {
+          "date": "2026-12-07",
+          "price": 9.18,
+          "tsr": 6.1,
+          "pct": 27.8,
+          "rank": 66,
           "ranked": 91
         }
       ]
@@ -440,11 +448,11 @@
         }
       ],
       "targets": {
-        "currentPrice": 9.02,
-        "tsr50": 21.0,
-        "tsr75": 48.0,
-        "price50": 11.09,
-        "price75": 13.57
+        "currentPrice": 9.18,
+        "tsr50": 21.3,
+        "tsr75": 47.4,
+        "price50": 11.12,
+        "price75": 13.51
       },
       "series": [
         {
@@ -680,11 +688,19 @@
           "ranked": 93
         },
         {
-          "date": "2026-11-30",
-          "price": 9.02,
+          "date": "2026-12-01",
+          "price": 9.18,
           "tsr": -1.1,
-          "pct": 32.6,
-          "rank": 63,
+          "pct": 31.5,
+          "rank": 64,
+          "ranked": 93
+        },
+        {
+          "date": "2026-12-07",
+          "price": 9.18,
+          "tsr": -0.8,
+          "pct": 31.5,
+          "rank": 64,
           "ranked": 93
         }
       ]
@@ -701,11 +717,11 @@
         }
       ],
       "targets": {
-        "currentPrice": 9.02,
-        "tsr50": 5.5,
-        "tsr75": 23.2,
-        "price50": 9.84,
-        "price75": 11.5
+        "currentPrice": 9.18,
+        "tsr50": 6.3,
+        "tsr75": 25.1,
+        "price50": 9.91,
+        "price75": 11.67
       },
       "series": [
         {
@@ -845,11 +861,19 @@
           "ranked": 99
         },
         {
-          "date": "2026-11-30",
-          "price": 9.02,
+          "date": "2026-12-01",
+          "price": 9.18,
           "tsr": -2.8,
           "pct": 34.7,
           "rank": 65,
+          "ranked": 99
+        },
+        {
+          "date": "2026-12-07",
+          "price": 9.18,
+          "tsr": -2.5,
+          "pct": 36.7,
+          "rank": 63,
           "ranked": 99
         }
       ]
@@ -866,11 +890,11 @@
         }
       ],
       "targets": {
-        "currentPrice": 9.02,
-        "tsr50": 5.2,
-        "tsr75": 16.4,
-        "price50": 8.69,
-        "price75": 9.61
+        "currentPrice": 9.18,
+        "tsr50": 5.3,
+        "tsr75": 17.7,
+        "price50": 8.7,
+        "price75": 9.72
       },
       "series": [
         {
@@ -914,9 +938,17 @@
           "ranked": 99
         },
         {
-          "date": "2026-11-30",
-          "price": 9.02,
-          "tsr": 9.7,
+          "date": "2026-12-01",
+          "price": 9.18,
+          "tsr": 9.8,
+          "pct": 58.2,
+          "rank": 42,
+          "ranked": 99
+        },
+        {
+          "date": "2026-12-07",
+          "price": 9.18,
+          "tsr": 10.1,
           "pct": 58.2,
           "rank": 42,
           "ranked": 99

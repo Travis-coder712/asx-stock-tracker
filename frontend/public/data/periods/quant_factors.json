@@ -29,7 +29,7 @@
         {
           "ticker": "SGP.AX",
           "name": "Stockland",
-          "shares": 129.8082,
+          "shares": 129.8081,
           "buyPrice": 3.85,
           "buyDate": "2024-01-02",
           "rationale": ""
@@ -114,7 +114,7 @@
         },
         {
           "date": "2024-01-08",
-          "totalValue": 4774.48,
+          "totalValue": 4774.47,
           "dailyReturn": -0.9046
         },
         {
@@ -130,7 +130,7 @@
         {
           "date": "2024-01-11",
           "totalValue": 4882.1,
-          "dailyReturn": 0.7942
+          "dailyReturn": 0.7943
         },
         {
           "date": "2024-01-12",
@@ -239,7 +239,7 @@
         },
         {
           "date": "2024-02-13",
-          "totalValue": 5124.7,
+          "totalValue": 5124.69,
           "dailyReturn": -0.3255
         },
         {
@@ -290,7 +290,7 @@
         {
           "date": "2024-02-27",
           "totalValue": 5147.96,
-          "dailyReturn": -0.5359
+          "dailyReturn": -0.536
         },
         {
           "date": "2024-02-28",
@@ -414,7 +414,7 @@
         },
         {
           "date": "2024-04-04",
-          "totalValue": 5579.99,
+          "totalValue": 5579.98,
           "dailyReturn": 0.3683
         },
         {
@@ -500,7 +500,7 @@
         {
           "date": "2024-04-30",
           "totalValue": 5559.95,
-          "dailyReturn": -0.5092
+          "dailyReturn": -0.5091
         },
         {
           "date": "2024-05-01",
@@ -580,7 +580,7 @@
         {
           "date": "2024-05-22",
           "totalValue": 5653.96,
-          "dailyReturn": -1.2913
+          "dailyReturn": -1.2912
         },
         {
           "date": "2024-05-23",
@@ -619,7 +619,7 @@
         },
         {
           "date": "2024-06-03",
-          "totalValue": 5590.46,
+          "totalValue": 5590.45,
           "dailyReturn": 0.4048
         },
         {
@@ -660,7 +660,7 @@
         {
           "date": "2024-06-14",
           "totalValue": 5618.24,
-          "dailyReturn": 0.556
+          "dailyReturn": 0.5559
         },
         {
           "date": "2024-06-17",
@@ -710,7 +710,7 @@
         {
           "date": "2024-06-28",
           "totalValue": 5676.03,
-          "dailyReturn": 0.2976
+          "dailyReturn": 0.2977
         }
       ],
       "endValue": 5676.03,
@@ -855,7 +855,7 @@
         },
         {
           "date": "2024-07-12",
-          "totalValue": 5819.86,
+          "totalValue": 5819.85,
           "dailyReturn": 0.7617
         },
         {
@@ -881,7 +881,7 @@
         {
           "date": "2024-07-19",
           "totalValue": 5814.46,
-          "dailyReturn": -0.7711
+          "dailyReturn": -0.7712
         },
         {
           "date": "2024-07-22",
@@ -1246,7 +1246,7 @@
         {
           "date": "2024-10-30",
           "totalValue": 6695.07,
-          "dailyReturn": -0.1521
+          "dailyReturn": -0.152
         },
         {
           "date": "2024-10-31",
@@ -1260,7 +1260,7 @@
         },
         {
           "date": "2024-11-04",
-          "totalValue": 6711.95,
+          "totalValue": 6711.94,
           "dailyReturn": 0.4473
         },
         {
@@ -1376,7 +1376,7 @@
         {
           "date": "2024-12-05",
           "totalValue": 7658.2,
-          "dailyReturn": 0.3594
+          "dailyReturn": 0.3593
         },
         {
           "date": "2024-12-06",
@@ -1395,7 +1395,7 @@
         },
         {
           "date": "2024-12-11",
-          "totalValue": 7314.0,
+          "totalValue": 7314.01,
           "dailyReturn": -0.2047
         },
         {
@@ -1524,7 +1524,7 @@
           "ticker": "PME.AX",
           "name": "Pro Medicus Limited",
           "shares": 2.89,
-          "buyPrice": 250.6,
+          "buyPrice": 250.59,
           "buyDate": "2025-01-02",
           "rationale": ""
         },
@@ -1561,7 +1561,7 @@
         },
         {
           "date": "2025-01-03",
-          "totalValue": 7283.19,
+          "totalValue": 7283.2,
           "dailyReturn": 0.5645
         },
         {
@@ -1696,7 +1696,7 @@
         },
         {
           "date": "2025-02-12",
-          "totalValue": 7609.71,
+          "totalValue": 7609.72,
           "dailyReturn": 0.2171
         },
         {
@@ -1852,7 +1852,7 @@
         {
           "date": "2025-03-27",
           "totalValue": 7113.85,
-          "dailyReturn": -1.4785
+          "dailyReturn": -1.4784
         },
         {
           "date": "2025-03-28",
@@ -2032,7 +2032,7 @@
         {
           "date": "2025-05-21",
           "totalValue": 8155.59,
-          "dailyReturn": 0.7311
+          "dailyReturn": 0.7312
         },
         {
           "date": "2025-05-22",
@@ -2692,7 +2692,7 @@
         },
         {
           "date": "2025-10-28",
-          "totalValue": 9324.43,
+          "totalValue": 9324.44,
           "dailyReturn": -0.3847
         },
         {
@@ -2802,7 +2802,7 @@
         },
         {
           "date": "2025-11-27",
-          "totalValue": 9007.24,
+          "totalValue": 9007.23,
           "dailyReturn": -0.1311
         },
         {
@@ -3279,7 +3279,7 @@
         {
           "date": "2026-03-19",
           "totalValue": 7507.64,
-          "dailyReturn": -4.5078
+          "dailyReturn": -4.5079
         },
         {
           "date": "2026-03-20",
@@ -3651,7 +3651,7 @@
           "shares": 135.3284,
           "buyPrice": 5.83,
           "buyDate": "2026-07-01",
-          "rationale": ""
+          "rationale": null
         },
         {
           "ticker": "WGX.AX",
@@ -3659,7 +3659,7 @@
           "shares": 171.3549,
           "buyPrice": 4.61,
           "buyDate": "2026-07-01",
-          "rationale": ""
+          "rationale": null
         },
         {
           "ticker": "SOL.AX",
@@ -3667,7 +3667,7 @@
           "shares": 17.7086,
           "buyPrice": 44.58,
           "buyDate": "2026-07-01",
-          "rationale": ""
+          "rationale": null
         },
         {
           "ticker": "GMD.AX",
@@ -3675,7 +3675,7 @@
           "shares": 152.7514,
           "buyPrice": 5.17,
           "buyDate": "2026-07-01",
-          "rationale": ""
+          "rationale": null
         },
         {
           "ticker": "APE.AX",
@@ -3683,7 +3683,7 @@
           "shares": 36.063,
           "buyPrice": 21.89,
           "buyDate": "2026-07-01",
-          "rationale": ""
+          "rationale": null
         },
         {
           "ticker": "360.AX",
@@ -3691,7 +3691,7 @@
           "shares": 30.1751,
           "buyPrice": 26.16,
           "buyDate": "2026-07-01",
-          "rationale": ""
+          "rationale": null
         },
         {
           "ticker": "EVN.AX",
@@ -3699,7 +3699,7 @@
           "shares": 69.2785,
           "buyPrice": 11.39,
           "buyDate": "2026-07-01",
-          "rationale": ""
+          "rationale": null
         },
         {
           "ticker": "PRU.AX",
@@ -3707,7 +3707,7 @@
           "shares": 166.6699,
           "buyPrice": 4.74,
           "buyDate": "2026-07-01",
-          "rationale": ""
+          "rationale": null
         },
         {
           "ticker": "VCX.AX",
@@ -3715,7 +3715,7 @@
           "shares": 308.6793,
           "buyPrice": 2.56,
           "buyDate": "2026-07-01",
-          "rationale": ""
+          "rationale": null
         },
         {
           "ticker": "ALD.AX",
@@ -3723,7 +3723,7 @@
           "shares": 25.0807,
           "buyPrice": 31.47,
           "buyDate": "2026-07-01",
-          "rationale": ""
+          "rationale": null
         }
       ],
       "snapshots": [
@@ -4269,15 +4269,40 @@
         },
         {
           "date": "2026-11-30",
-          "totalValue": 8405.91,
-          "dailyReturn": 1.8002
+          "totalValue": 8510.06,
+          "dailyReturn": 3.0615
+        },
+        {
+          "date": "2026-12-01",
+          "totalValue": 8578.8,
+          "dailyReturn": 0.8078
+        },
+        {
+          "date": "2026-12-02",
+          "totalValue": 8594.07,
+          "dailyReturn": 0.178
+        },
+        {
+          "date": "2026-12-03",
+          "totalValue": 8665.61,
+          "dailyReturn": 0.8324
+        },
+        {
+          "date": "2026-12-04",
+          "totalValue": 8806.43,
+          "dailyReturn": 1.6251
+        },
+        {
+          "date": "2026-12-07",
+          "totalValue": 8964.95,
+          "dailyReturn": 1.8
         }
       ],
-      "endValue": 8405.91,
-      "returnPct": 6.5,
-      "cumulativeReturn": 68.1
+      "endValue": 8964.95,
+      "returnPct": 13.6,
+      "cumulativeReturn": 79.3
     }
   ],
-  "finalValue": 8405.91,
-  "totalReturn": 68.1
+  "finalValue": 8964.95,
+  "totalReturn": 79.3
 }
