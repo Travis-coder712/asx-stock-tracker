@@ -1,32 +1,32 @@
 [
   {
     "id": "padley_momentum",
-    "totalReturn": 82.0,
-    "finalValue": 9098.16,
+    "totalReturn": 78.8,
+    "finalValue": 8940.53,
     "periods": 6
   },
   {
     "id": "quant_factors",
-    "totalReturn": 79.3,
-    "finalValue": 8964.95,
+    "totalReturn": 70.9,
+    "finalValue": 8544.82,
     "periods": 6
   },
   {
     "id": "dividend_income",
-    "totalReturn": 23.2,
-    "finalValue": 6160.7,
+    "totalReturn": 18.1,
+    "finalValue": 5906.39,
     "periods": 6
   },
   {
     "id": "contrarian_value",
-    "totalReturn": 14.1,
-    "finalValue": 5706.89,
+    "totalReturn": 12.4,
+    "finalValue": 5618.32,
     "periods": 6
   },
   {
     "id": "damodaran_dcf",
-    "totalReturn": 12.9,
-    "finalValue": 5646.33,
+    "totalReturn": 11.8,
+    "finalValue": 5590.95,
     "periods": 6
   }
 ]

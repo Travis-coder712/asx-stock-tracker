@@ -29,7 +29,7 @@
         {
           "ticker": "SGP.AX",
           "name": "Stockland",
-          "shares": 129.8081,
+          "shares": 129.8082,
           "buyPrice": 3.85,
           "buyDate": "2024-01-02",
           "rationale": ""
@@ -114,7 +114,7 @@
         },
         {
           "date": "2024-01-08",
-          "totalValue": 4774.47,
+          "totalValue": 4774.48,
           "dailyReturn": -0.9046
         },
         {
@@ -239,7 +239,7 @@
         },
         {
           "date": "2024-02-13",
-          "totalValue": 5124.69,
+          "totalValue": 5124.7,
           "dailyReturn": -0.3255
         },
         {
@@ -264,7 +264,7 @@
         },
         {
           "date": "2024-02-20",
-          "totalValue": 5171.13,
+          "totalValue": 5171.14,
           "dailyReturn": 1.7855
         },
         {
@@ -414,7 +414,7 @@
         },
         {
           "date": "2024-04-04",
-          "totalValue": 5579.98,
+          "totalValue": 5579.99,
           "dailyReturn": 0.3683
         },
         {
@@ -580,7 +580,7 @@
         {
           "date": "2024-05-22",
           "totalValue": 5653.96,
-          "dailyReturn": -1.2912
+          "dailyReturn": -1.2913
         },
         {
           "date": "2024-05-23",
@@ -619,7 +619,7 @@
         },
         {
           "date": "2024-06-03",
-          "totalValue": 5590.45,
+          "totalValue": 5590.46,
           "dailyReturn": 0.4048
         },
         {
@@ -710,7 +710,7 @@
         {
           "date": "2024-06-28",
           "totalValue": 5676.03,
-          "dailyReturn": 0.2977
+          "dailyReturn": 0.2976
         }
       ],
       "endValue": 5676.03,
@@ -855,7 +855,7 @@
         },
         {
           "date": "2024-07-12",
-          "totalValue": 5819.85,
+          "totalValue": 5819.86,
           "dailyReturn": 0.7617
         },
         {
@@ -875,13 +875,13 @@
         },
         {
           "date": "2024-07-18",
-          "totalValue": 5859.64,
+          "totalValue": 5859.65,
           "dailyReturn": -1.1121
         },
         {
           "date": "2024-07-19",
           "totalValue": 5814.46,
-          "dailyReturn": -0.7712
+          "dailyReturn": -0.7711
         },
         {
           "date": "2024-07-22",
@@ -981,7 +981,7 @@
         {
           "date": "2024-08-16",
           "totalValue": 6100.82,
-          "dailyReturn": 1.5649
+          "dailyReturn": 1.5648
         },
         {
           "date": "2024-08-19",
@@ -1001,7 +1001,7 @@
         {
           "date": "2024-08-22",
           "totalValue": 6213.28,
-          "dailyReturn": 0.9321
+          "dailyReturn": 0.932
         },
         {
           "date": "2024-08-23",
@@ -1236,7 +1236,7 @@
         {
           "date": "2024-10-28",
           "totalValue": 6695.09,
-          "dailyReturn": 0.6675
+          "dailyReturn": 0.6676
         },
         {
           "date": "2024-10-29",
@@ -1246,7 +1246,7 @@
         {
           "date": "2024-10-30",
           "totalValue": 6695.07,
-          "dailyReturn": -0.152
+          "dailyReturn": -0.1521
         },
         {
           "date": "2024-10-31",
@@ -1301,7 +1301,7 @@
         {
           "date": "2024-11-14",
           "totalValue": 7040.5,
-          "dailyReturn": 1.0651
+          "dailyReturn": 1.065
         },
         {
           "date": "2024-11-15",
@@ -1561,13 +1561,13 @@
         },
         {
           "date": "2025-01-03",
-          "totalValue": 7283.2,
+          "totalValue": 7283.19,
           "dailyReturn": 0.5645
         },
         {
           "date": "2025-01-06",
           "totalValue": 7298.54,
-          "dailyReturn": 0.2107
+          "dailyReturn": 0.2108
         },
         {
           "date": "2025-01-07",
@@ -1696,7 +1696,7 @@
         },
         {
           "date": "2025-02-12",
-          "totalValue": 7609.72,
+          "totalValue": 7609.71,
           "dailyReturn": 0.2171
         },
         {
@@ -1852,7 +1852,7 @@
         {
           "date": "2025-03-27",
           "totalValue": 7113.85,
-          "dailyReturn": -1.4784
+          "dailyReturn": -1.4785
         },
         {
           "date": "2025-03-28",
@@ -2081,7 +2081,7 @@
         },
         {
           "date": "2025-06-04",
-          "totalValue": 8377.49,
+          "totalValue": 8377.48,
           "dailyReturn": 0.678
         },
         {
@@ -2282,7 +2282,7 @@
         },
         {
           "date": "2025-07-04",
-          "totalValue": 8293.23,
+          "totalValue": 8293.22,
           "dailyReturn": 0.586
         },
         {
@@ -2692,7 +2692,7 @@
         },
         {
           "date": "2025-10-28",
-          "totalValue": 9324.44,
+          "totalValue": 9324.43,
           "dailyReturn": -0.3847
         },
         {
@@ -2708,7 +2708,7 @@
         {
           "date": "2025-10-31",
           "totalValue": 9207.89,
-          "dailyReturn": 0.822
+          "dailyReturn": 0.8221
         },
         {
           "date": "2025-11-03",
@@ -2802,13 +2802,13 @@
         },
         {
           "date": "2025-11-27",
-          "totalValue": 9007.23,
+          "totalValue": 9007.24,
           "dailyReturn": -0.1311
         },
         {
           "date": "2025-11-28",
           "totalValue": 9057.14,
-          "dailyReturn": 0.5541
+          "dailyReturn": 0.554
         },
         {
           "date": "2025-12-01",
@@ -2940,8 +2940,8 @@
         {
           "ticker": "PRU.AX",
           "name": "Perseus Mining Limited",
-          "shares": 161.3003,
-          "buyPrice": 5.52,
+          "shares": 163.1951,
+          "buyPrice": 5.45,
           "buyDate": "2026-01-02",
           "rationale": ""
         },
@@ -3034,7 +3034,7 @@
         {
           "date": "2026-01-08",
           "totalValue": 8897.18,
-          "dailyReturn": 0.0745
+          "dailyReturn": 0.0746
         },
         {
           "date": "2026-01-09",
@@ -3049,7 +3049,7 @@
         {
           "date": "2026-01-13",
           "totalValue": 8998.2,
-          "dailyReturn": 0.1711
+          "dailyReturn": 0.171
         },
         {
           "date": "2026-01-14",
@@ -3403,7 +3403,7 @@
         },
         {
           "date": "2026-04-27",
-          "totalValue": 8040.56,
+          "totalValue": 8040.57,
           "dailyReturn": 0.8996
         },
         {
@@ -3499,7 +3499,7 @@
         {
           "date": "2026-05-22",
           "totalValue": 7590.1,
-          "dailyReturn": 0.4503
+          "dailyReturn": 0.4502
         },
         {
           "date": "2026-05-25",
@@ -3704,8 +3704,8 @@
         {
           "ticker": "PRU.AX",
           "name": "Perseus Mining Limited",
-          "shares": 166.6699,
-          "buyPrice": 4.74,
+          "shares": 168.6277,
+          "buyPrice": 4.68,
           "buyDate": "2026-07-01",
           "rationale": null
         },
@@ -4294,15 +4294,60 @@
         },
         {
           "date": "2026-12-07",
-          "totalValue": 8964.95,
-          "dailyReturn": 1.8
+          "totalValue": 9002.1,
+          "dailyReturn": 2.2219
+        },
+        {
+          "date": "2026-12-08",
+          "totalValue": 9008.59,
+          "dailyReturn": 0.072
+        },
+        {
+          "date": "2026-12-09",
+          "totalValue": 8909.2,
+          "dailyReturn": -1.1032
+        },
+        {
+          "date": "2026-12-10",
+          "totalValue": 9025.13,
+          "dailyReturn": 1.3012
+        },
+        {
+          "date": "2026-12-11",
+          "totalValue": 8716.68,
+          "dailyReturn": -3.4177
+        },
+        {
+          "date": "2026-12-14",
+          "totalValue": 8643.72,
+          "dailyReturn": -0.837
+        },
+        {
+          "date": "2026-12-15",
+          "totalValue": 8706.99,
+          "dailyReturn": 0.732
+        },
+        {
+          "date": "2026-12-16",
+          "totalValue": 8606.92,
+          "dailyReturn": -1.1494
+        },
+        {
+          "date": "2026-12-17",
+          "totalValue": 8610.56,
+          "dailyReturn": 0.0424
+        },
+        {
+          "date": "2026-12-18",
+          "totalValue": 8544.82,
+          "dailyReturn": -0.7635
         }
       ],
-      "endValue": 8964.95,
-      "returnPct": 13.6,
-      "cumulativeReturn": 79.3
+      "endValue": 8544.82,
+      "returnPct": 8.2,
+      "cumulativeReturn": 70.9
     }
   ],
-  "finalValue": 8964.95,
-  "totalReturn": 79.3
+  "finalValue": 8544.82,
+  "totalReturn": 70.9
 }

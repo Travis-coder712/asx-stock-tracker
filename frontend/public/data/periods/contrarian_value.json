@@ -76,7 +76,7 @@
         {
           "date": "2024-01-03",
           "totalValue": 4936.78,
-          "dailyReturn": -1.2645
+          "dailyReturn": -1.2644
         },
         {
           "date": "2024-01-04",
@@ -355,7 +355,7 @@
         },
         {
           "date": "2024-03-22",
-          "totalValue": 5036.82,
+          "totalValue": 5036.83,
           "dailyReturn": -1.3238
         },
         {
@@ -436,7 +436,7 @@
         {
           "date": "2024-04-17",
           "totalValue": 4797.33,
-          "dailyReturn": -0.0347
+          "dailyReturn": -0.0348
         },
         {
           "date": "2024-04-18",
@@ -556,7 +556,7 @@
         {
           "date": "2024-05-22",
           "totalValue": 4683.84,
-          "dailyReturn": -0.7456
+          "dailyReturn": -0.7457
         },
         {
           "date": "2024-05-23",
@@ -586,7 +586,7 @@
         {
           "date": "2024-05-30",
           "totalValue": 4624.44,
-          "dailyReturn": -0.8397
+          "dailyReturn": -0.8398
         },
         {
           "date": "2024-05-31",
@@ -621,7 +621,7 @@
         {
           "date": "2024-06-11",
           "totalValue": 4626.77,
-          "dailyReturn": -1.6269
+          "dailyReturn": -1.6268
         },
         {
           "date": "2024-06-12",
@@ -721,7 +721,7 @@
         {
           "ticker": "NEC.AX",
           "name": "Nine Entertainment Co. Holdings Limited",
-          "shares": 797.9156,
+          "shares": 797.9155,
           "buyPrice": 0.82,
           "buyDate": "2024-07-01",
           "rationale": ""
@@ -838,7 +838,7 @@
         {
           "date": "2024-07-22",
           "totalValue": 4731.85,
-          "dailyReturn": -0.8996
+          "dailyReturn": -0.8997
         },
         {
           "date": "2024-07-23",
@@ -927,7 +927,7 @@
         },
         {
           "date": "2024-08-15",
-          "totalValue": 4781.03,
+          "totalValue": 4781.04,
           "dailyReturn": -0.0872
         },
         {
@@ -942,13 +942,13 @@
         },
         {
           "date": "2024-08-20",
-          "totalValue": 4800.28,
+          "totalValue": 4800.27,
           "dailyReturn": -0.6675
         },
         {
           "date": "2024-08-21",
           "totalValue": 4770.31,
-          "dailyReturn": -0.6243
+          "dailyReturn": -0.6242
         },
         {
           "date": "2024-08-22",
@@ -1078,7 +1078,7 @@
         {
           "date": "2024-09-26",
           "totalValue": 4988.7,
-          "dailyReturn": 1.6304
+          "dailyReturn": 1.6303
         },
         {
           "date": "2024-09-27",
@@ -1208,7 +1208,7 @@
         {
           "date": "2024-11-01",
           "totalValue": 4713.92,
-          "dailyReturn": -0.3727
+          "dailyReturn": -0.3728
         },
         {
           "date": "2024-11-04",
@@ -1288,7 +1288,7 @@
         {
           "date": "2024-11-25",
           "totalValue": 4882.69,
-          "dailyReturn": -0.3359
+          "dailyReturn": -0.336
         },
         {
           "date": "2024-11-26",
@@ -1520,7 +1520,7 @@
         {
           "date": "2025-01-13",
           "totalValue": 4685.89,
-          "dailyReturn": -0.8262
+          "dailyReturn": -0.8263
         },
         {
           "date": "2025-01-14",
@@ -1609,7 +1609,7 @@
         },
         {
           "date": "2025-02-07",
-          "totalValue": 4796.66,
+          "totalValue": 4796.67,
           "dailyReturn": -0.5791
         },
         {
@@ -1695,7 +1695,7 @@
         {
           "date": "2025-03-04",
           "totalValue": 4926.21,
-          "dailyReturn": -1.3545
+          "dailyReturn": -1.3546
         },
         {
           "date": "2025-03-05",
@@ -1784,7 +1784,7 @@
         },
         {
           "date": "2025-03-28",
-          "totalValue": 4770.76,
+          "totalValue": 4770.75,
           "dailyReturn": -0.7872
         },
         {
@@ -1839,7 +1839,7 @@
         },
         {
           "date": "2025-04-14",
-          "totalValue": 4510.69,
+          "totalValue": 4510.68,
           "dailyReturn": 1.044
         },
         {
@@ -1855,7 +1855,7 @@
         {
           "date": "2025-04-17",
           "totalValue": 4538.24,
-          "dailyReturn": 1.3975
+          "dailyReturn": 1.3976
         },
         {
           "date": "2025-04-22",
@@ -2154,7 +2154,7 @@
         {
           "ticker": "NEC.AX",
           "name": "Nine Entertainment Co. Holdings Limited",
-          "shares": 697.8876,
+          "shares": 697.8877,
           "buyPrice": 1.04,
           "buyDate": "2025-07-01",
           "rationale": ""
@@ -2722,7 +2722,7 @@
         {
           "date": "2025-12-02",
           "totalValue": 5755.21,
-          "dailyReturn": 0.6824
+          "dailyReturn": 0.6825
         },
         {
           "date": "2025-12-03",
@@ -4150,15 +4150,60 @@
         },
         {
           "date": "2026-12-07",
-          "totalValue": 5706.89,
-          "dailyReturn": -0.0165
+          "totalValue": 5715.66,
+          "dailyReturn": 0.1371
+        },
+        {
+          "date": "2026-12-08",
+          "totalValue": 5718.45,
+          "dailyReturn": 0.0489
+        },
+        {
+          "date": "2026-12-09",
+          "totalValue": 5751.05,
+          "dailyReturn": 0.57
+        },
+        {
+          "date": "2026-12-10",
+          "totalValue": 5738.34,
+          "dailyReturn": -0.2209
+        },
+        {
+          "date": "2026-12-11",
+          "totalValue": 5601.82,
+          "dailyReturn": -2.3792
+        },
+        {
+          "date": "2026-12-14",
+          "totalValue": 5555.39,
+          "dailyReturn": -0.8288
+        },
+        {
+          "date": "2026-12-15",
+          "totalValue": 5583.27,
+          "dailyReturn": 0.5019
+        },
+        {
+          "date": "2026-12-16",
+          "totalValue": 5545.53,
+          "dailyReturn": -0.676
+        },
+        {
+          "date": "2026-12-17",
+          "totalValue": 5572.2,
+          "dailyReturn": 0.481
+        },
+        {
+          "date": "2026-12-18",
+          "totalValue": 5618.32,
+          "dailyReturn": 0.8278
         }
       ],
-      "endValue": 5706.89,
-      "returnPct": 9.1,
-      "cumulativeReturn": 14.1
+      "endValue": 5618.32,
+      "returnPct": 7.4,
+      "cumulativeReturn": 12.4
     }
   ],
-  "finalValue": 5706.89,
-  "totalReturn": 14.1
+  "finalValue": 5618.32,
+  "totalReturn": 12.4
 }

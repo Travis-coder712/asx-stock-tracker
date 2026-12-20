@@ -1,12 +1,12 @@
 {
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-18",
   "index": {
     "name": "ASX 100",
     "maxDrawdown": -14.1,
-    "current": 7741.6,
-    "ma200": 7414.3,
-    "pctVsMa200": 4.4,
-    "riskOff": false
+    "current": 7407.3,
+    "ma200": 7416.1,
+    "pctVsMa200": -0.1,
+    "riskOff": true
   },
   "strategies": [
     {
@@ -14,7 +14,7 @@
       "name": "Padley Momentum",
       "beta": 1.28,
       "maxDrawdown": -47.7,
-      "currentValue": 6840.68,
+      "currentValue": 6999.5,
       "holdings": 10,
       "exposure": {
         "rates": 10,
@@ -29,7 +29,7 @@
       "name": "Quant Factors",
       "beta": 1.19,
       "maxDrawdown": -45.0,
-      "currentValue": 7386.49,
+      "currentValue": 7343.17,
       "holdings": 10,
       "exposure": {
         "rates": 20,
@@ -44,7 +44,7 @@
       "name": "Dividend Income",
       "beta": 0.92,
       "maxDrawdown": -23.0,
-      "currentValue": 6324.75,
+      "currentValue": 6159.11,
       "holdings": 10,
       "exposure": {
         "rates": 30,
@@ -59,7 +59,7 @@
       "name": "Damodaran Value",
       "beta": 0.77,
       "maxDrawdown": -15.5,
-      "currentValue": 5907.89,
+      "currentValue": 5776.73,
       "holdings": 10,
       "exposure": {
         "rates": 20,
@@ -74,7 +74,7 @@
       "name": "Contrarian Value",
       "beta": 0.72,
       "maxDrawdown": -17.7,
-      "currentValue": 5581.0,
+      "currentValue": 5442.48,
       "holdings": 7,
       "exposure": {
         "rates": 29,

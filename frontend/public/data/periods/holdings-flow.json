@@ -55,7 +55,7 @@
             },
             "H2-2026": {
               "rank": 10,
-              "ret": -24.6
+              "ret": -25.7
             }
           }
         },
@@ -84,8 +84,8 @@
               "ret": -8.4
             },
             "H2-2026": {
-              "rank": 6,
-              "ret": 5.7
+              "rank": 3,
+              "ret": 23.1
             }
           }
         },
@@ -115,7 +115,7 @@
             },
             "H2-2026": {
               "rank": 9,
-              "ret": -6.4
+              "ret": -8.0
             }
           }
         },
@@ -314,8 +314,8 @@
               "ret": -6.3
             },
             "H2-2026": {
-              "rank": 5,
-              "ret": 15.6
+              "rank": 6,
+              "ret": 8.6
             }
           }
         },
@@ -365,7 +365,7 @@
           "cells": {
             "H2-2026": {
               "rank": 1,
-              "ret": 47.1
+              "ret": 43.6
             }
           }
         },
@@ -375,7 +375,7 @@
           "cells": {
             "H2-2026": {
               "rank": 2,
-              "ret": 37.0
+              "ret": 29.6
             }
           }
         },
@@ -384,8 +384,8 @@
           "name": "Capricorn Metals Ltd",
           "cells": {
             "H2-2026": {
-              "rank": 3,
-              "ret": 23.4
+              "rank": 4,
+              "ret": 20.7
             }
           }
         },
@@ -394,8 +394,8 @@
           "name": "Regis Resources Limited",
           "cells": {
             "H2-2026": {
-              "rank": 4,
-              "ret": 21.7
+              "rank": 5,
+              "ret": 14.3
             }
           }
         },
@@ -405,7 +405,7 @@
           "cells": {
             "H2-2026": {
               "rank": 7,
-              "ret": 3.9
+              "ret": -1.1
             }
           }
         },
@@ -415,7 +415,7 @@
           "cells": {
             "H2-2026": {
               "rank": 8,
-              "ret": -1.4
+              "ret": -2.6
             }
           }
         }
@@ -476,7 +476,7 @@
             },
             "H2-2026": {
               "rank": 9,
-              "ret": -24.6
+              "ret": -25.7
             }
           }
         },
@@ -523,8 +523,8 @@
               "ret": 24.8
             },
             "H2-2026": {
-              "rank": 7,
-              "ret": 9.7
+              "rank": 6,
+              "ret": 7.3
             }
           }
         },
@@ -714,7 +714,7 @@
             },
             "H2-2026": {
               "rank": 8,
-              "ret": -1.5
+              "ret": -3.4
             }
           }
         },
@@ -745,8 +745,8 @@
               "ret": -6.3
             },
             "H2-2026": {
-              "rank": 6,
-              "ret": 15.6
+              "rank": 5,
+              "ret": 8.6
             }
           }
         },
@@ -760,7 +760,7 @@
             },
             "H2-2026": {
               "rank": 2,
-              "ret": 47.1
+              "ret": 32.0
             }
           }
         },
@@ -790,7 +790,7 @@
           "cells": {
             "H2-2026": {
               "rank": 1,
-              "ret": 47.1
+              "ret": 43.6
             }
           }
         },
@@ -800,7 +800,7 @@
           "cells": {
             "H2-2026": {
               "rank": 3,
-              "ret": 37.0
+              "ret": 29.6
             }
           }
         },
@@ -810,7 +810,7 @@
           "cells": {
             "H2-2026": {
               "rank": 4,
-              "ret": 21.7
+              "ret": 14.3
             }
           }
         },
@@ -819,8 +819,8 @@
           "name": "Ampol Limited",
           "cells": {
             "H2-2026": {
-              "rank": 5,
-              "ret": 16.9
+              "rank": 7,
+              "ret": 6.6
             }
           }
         },
@@ -830,7 +830,7 @@
           "cells": {
             "H2-2026": {
               "rank": 10,
-              "ret": -33.3
+              "ret": -30.5
             }
           }
         }
@@ -943,7 +943,7 @@
             },
             "H2-2026": {
               "rank": 8,
-              "ret": 3.9
+              "ret": 1.7
             }
           }
         },
@@ -999,7 +999,7 @@
             },
             "H2-2026": {
               "rank": 10,
-              "ret": -12.5
+              "ret": -16.6
             }
           }
         },
@@ -1055,7 +1055,7 @@
             },
             "H2-2026": {
               "rank": 9,
-              "ret": -1.6
+              "ret": -5.3
             }
           }
         },
@@ -1084,8 +1084,8 @@
               "ret": -26.3
             },
             "H2-2026": {
-              "rank": 6,
-              "ret": 11.9
+              "rank": 4,
+              "ret": 12.3
             }
           }
         },
@@ -1142,42 +1142,12 @@
           }
         },
         {
-          "ticker": "VEA",
-          "name": "Viva Energy Group Limited",
-          "cells": {
-            "H2-2026": {
-              "rank": 1,
-              "ret": 29.0
-            }
-          }
-        },
-        {
-          "ticker": "WDS",
-          "name": "Woodside Energy Group Ltd",
-          "cells": {
-            "H2-2026": {
-              "rank": 2,
-              "ret": 21.4
-            }
-          }
-        },
-        {
-          "ticker": "ALD",
-          "name": "Ampol Limited",
-          "cells": {
-            "H2-2026": {
-              "rank": 3,
-              "ret": 16.9
-            }
-          }
-        },
-        {
           "ticker": "DXS",
           "name": "DEXUS",
           "cells": {
             "H2-2026": {
-              "rank": 4,
-              "ret": 16.0
+              "rank": 1,
+              "ret": 18.0
             }
           }
         },
@@ -1186,8 +1156,38 @@
           "name": "AGL Energy Limited",
           "cells": {
             "H2-2026": {
+              "rank": 2,
+              "ret": 14.4
+            }
+          }
+        },
+        {
+          "ticker": "WDS",
+          "name": "Woodside Energy Group Ltd",
+          "cells": {
+            "H2-2026": {
+              "rank": 3,
+              "ret": 13.6
+            }
+          }
+        },
+        {
+          "ticker": "VEA",
+          "name": "Viva Energy Group Limited",
+          "cells": {
+            "H2-2026": {
               "rank": 5,
-              "ret": 12.8
+              "ret": 8.6
+            }
+          }
+        },
+        {
+          "ticker": "ALD",
+          "name": "Ampol Limited",
+          "cells": {
+            "H2-2026": {
+              "rank": 6,
+              "ret": 6.6
             }
           }
         },
@@ -1197,7 +1197,7 @@
           "cells": {
             "H2-2026": {
               "rank": 7,
-              "ret": 7.4
+              "ret": 6.1
             }
           }
         }
@@ -1283,8 +1283,8 @@
               "ret": 24.8
             },
             "H2-2026": {
-              "rank": 6,
-              "ret": 9.7
+              "rank": 7,
+              "ret": 7.3
             }
           }
         },
@@ -1392,7 +1392,7 @@
             },
             "H2-2026": {
               "rank": 9,
-              "ret": -12.5
+              "ret": -16.6
             }
           }
         },
@@ -1495,8 +1495,8 @@
               "ret": 14.8
             },
             "H2-2026": {
-              "rank": 7,
-              "ret": 7.4
+              "rank": 6,
+              "ret": 10.4
             }
           }
         },
@@ -1506,7 +1506,7 @@
           "cells": {
             "H2-2026": {
               "rank": 1,
-              "ret": 52.8
+              "ret": 46.0
             }
           }
         },
@@ -1516,17 +1516,7 @@
           "cells": {
             "H2-2026": {
               "rank": 2,
-              "ret": 27.7
-            }
-          }
-        },
-        {
-          "ticker": "BPT",
-          "name": "Beach Energy Limited",
-          "cells": {
-            "H2-2026": {
-              "rank": 3,
-              "ret": 13.2
+              "ret": 29.6
             }
           }
         },
@@ -1535,8 +1525,8 @@
           "name": "AGL Energy Limited",
           "cells": {
             "H2-2026": {
-              "rank": 4,
-              "ret": 12.8
+              "rank": 3,
+              "ret": 14.4
             }
           }
         },
@@ -1545,8 +1535,18 @@
           "name": "Sonic Healthcare Limited",
           "cells": {
             "H2-2026": {
+              "rank": 4,
+              "ret": 12.3
+            }
+          }
+        },
+        {
+          "ticker": "BPT",
+          "name": "Beach Energy Limited",
+          "cells": {
+            "H2-2026": {
               "rank": 5,
-              "ret": 10.3
+              "ret": 11.4
             }
           }
         },
@@ -1556,7 +1556,7 @@
           "cells": {
             "H2-2026": {
               "rank": 8,
-              "ret": -1.8
+              "ret": -4.8
             }
           }
         },
@@ -1566,7 +1566,7 @@
           "cells": {
             "H2-2026": {
               "rank": 10,
-              "ret": -24.6
+              "ret": -25.7
             }
           }
         }
@@ -1627,7 +1627,7 @@
             },
             "H2-2026": {
               "rank": 7,
-              "ret": -12.5
+              "ret": -16.6
             }
           }
         },
@@ -1656,8 +1656,8 @@
               "ret": 24.8
             },
             "H2-2026": {
-              "rank": 5,
-              "ret": 9.7
+              "rank": 6,
+              "ret": 7.3
             }
           }
         },
@@ -1684,36 +1684,6 @@
             "H1-2026": {
               "rank": 3,
               "ret": -1.8
-            }
-          }
-        },
-        {
-          "ticker": "WDS",
-          "name": "Woodside Energy Group Ltd",
-          "cells": {
-            "H1-2024": {
-              "rank": 5,
-              "ret": -7.5
-            },
-            "H2-2024": {
-              "rank": 6,
-              "ret": -9.5
-            },
-            "H1-2025": {
-              "rank": 5,
-              "ret": -1.9
-            },
-            "H2-2025": {
-              "rank": 5,
-              "ret": 3.2
-            },
-            "H1-2026": {
-              "rank": 2,
-              "ret": 22.6
-            },
-            "H2-2026": {
-              "rank": 1,
-              "ret": 21.4
             }
           }
         },
@@ -1794,18 +1764,38 @@
               "ret": -26.3
             },
             "H2-2026": {
-              "rank": 4,
-              "ret": 11.9
+              "rank": 3,
+              "ret": 12.3
             }
           }
         },
         {
-          "ticker": "BPT",
-          "name": "Beach Energy Limited",
+          "ticker": "WDS",
+          "name": "Woodside Energy Group Ltd",
           "cells": {
+            "H1-2024": {
+              "rank": 5,
+              "ret": -7.5
+            },
+            "H2-2024": {
+              "rank": 6,
+              "ret": -9.5
+            },
+            "H1-2025": {
+              "rank": 5,
+              "ret": -1.9
+            },
+            "H2-2025": {
+              "rank": 5,
+              "ret": 3.2
+            },
+            "H1-2026": {
+              "rank": 2,
+              "ret": 22.6
+            },
             "H2-2026": {
               "rank": 2,
-              "ret": 13.2
+              "ret": 13.6
             }
           }
         },
@@ -1814,8 +1804,18 @@
           "name": "AGL Energy Limited",
           "cells": {
             "H2-2026": {
-              "rank": 3,
-              "ret": 12.8
+              "rank": 1,
+              "ret": 14.4
+            }
+          }
+        },
+        {
+          "ticker": "BPT",
+          "name": "Beach Energy Limited",
+          "cells": {
+            "H2-2026": {
+              "rank": 4,
+              "ret": 11.4
             }
           }
         },
@@ -1824,8 +1824,8 @@
           "name": "South32 Limited",
           "cells": {
             "H2-2026": {
-              "rank": 6,
-              "ret": 7.2
+              "rank": 5,
+              "ret": 9.4
             }
           }
         }
@@ -1898,7 +1898,7 @@
           ]
         },
         "H2-2026": {
-          "ret": -24.6,
+          "ret": -25.7,
           "strategies": [
             "padley_momentum",
             "quant_factors",
@@ -1911,7 +1911,7 @@
       "name": "AGL Energy Limited",
       "cells": {
         "H2-2026": {
-          "ret": 12.8,
+          "ret": 14.4,
           "strategies": [
             "dividend_income",
             "damodaran_dcf",
@@ -1924,7 +1924,7 @@
       "name": "Ampol Limited",
       "cells": {
         "H2-2026": {
-          "ret": 16.9,
+          "ret": 6.6,
           "strategies": [
             "quant_factors",
             "dividend_income"
@@ -1965,7 +1965,7 @@
       "name": "Ansell Limited",
       "cells": {
         "H2-2026": {
-          "ret": 52.8,
+          "ret": 46.0,
           "strategies": [
             "damodaran_dcf"
           ]
@@ -1976,7 +1976,7 @@
       "name": "Eagers Automotive Limited",
       "cells": {
         "H2-2026": {
-          "ret": -33.3,
+          "ret": -30.5,
           "strategies": [
             "quant_factors"
           ]
@@ -1998,7 +1998,7 @@
       "name": "Aurizon Holdings Limited",
       "cells": {
         "H2-2026": {
-          "ret": -1.8,
+          "ret": -4.8,
           "strategies": [
             "damodaran_dcf"
           ]
@@ -2009,7 +2009,7 @@
       "name": "Beach Energy Limited",
       "cells": {
         "H2-2026": {
-          "ret": 13.2,
+          "ret": 11.4,
           "strategies": [
             "damodaran_dcf",
             "contrarian_value"
@@ -2085,7 +2085,7 @@
           ]
         },
         "H2-2026": {
-          "ret": 7.4,
+          "ret": 10.4,
           "strategies": [
             "damodaran_dcf"
           ]
@@ -2107,7 +2107,7 @@
       "name": "Capricorn Metals Ltd",
       "cells": {
         "H2-2026": {
-          "ret": 23.4,
+          "ret": 20.7,
           "strategies": [
             "padley_momentum"
           ]
@@ -2170,7 +2170,7 @@
       "name": "DEXUS",
       "cells": {
         "H2-2026": {
-          "ret": 16.0,
+          "ret": 18.0,
           "strategies": [
             "dividend_income"
           ]
@@ -2195,7 +2195,7 @@
           ]
         },
         "H2-2026": {
-          "ret": 15.6,
+          "ret": 8.6,
           "strategies": [
             "padley_momentum",
             "quant_factors"
@@ -2249,7 +2249,7 @@
       "name": "Genesis Minerals Limited",
       "cells": {
         "H2-2026": {
-          "ret": 47.1,
+          "ret": 43.6,
           "strategies": [
             "padley_momentum",
             "quant_factors"
@@ -2326,7 +2326,7 @@
           ]
         },
         "H2-2026": {
-          "ret": -6.4,
+          "ret": -8.0,
           "strategies": [
             "padley_momentum"
           ]
@@ -2378,7 +2378,7 @@
           ]
         },
         "H2-2026": {
-          "ret": -12.5,
+          "ret": -16.6,
           "strategies": [
             "dividend_income",
             "damodaran_dcf",
@@ -2503,7 +2503,7 @@
           ]
         },
         "H2-2026": {
-          "ret": 3.9,
+          "ret": 1.7,
           "strategies": [
             "dividend_income"
           ]
@@ -2700,7 +2700,7 @@
           ]
         },
         "H2-2026": {
-          "ret": 5.7,
+          "ret": 23.1,
           "strategies": [
             "padley_momentum"
           ]
@@ -2718,7 +2718,7 @@
           ]
         },
         "H2-2026": {
-          "ret": 47.1,
+          "ret": 32.0,
           "strategies": [
             "quant_factors"
           ]
@@ -2818,7 +2818,7 @@
       "name": "Region Group",
       "cells": {
         "H2-2026": {
-          "ret": 7.4,
+          "ret": 6.1,
           "strategies": [
             "dividend_income"
           ]
@@ -2841,7 +2841,7 @@
           ]
         },
         "H2-2026": {
-          "ret": 27.7,
+          "ret": 29.6,
           "strategies": [
             "damodaran_dcf"
           ]
@@ -2852,7 +2852,7 @@
       "name": "Regis Resources Limited",
       "cells": {
         "H2-2026": {
-          "ret": 21.7,
+          "ret": 14.3,
           "strategies": [
             "padley_momentum",
             "quant_factors"
@@ -2902,7 +2902,7 @@
       "name": "South32 Limited",
       "cells": {
         "H2-2026": {
-          "ret": 7.2,
+          "ret": 9.4,
           "strategies": [
             "contrarian_value"
           ]
@@ -2943,7 +2943,7 @@
           ]
         },
         "H2-2026": {
-          "ret": -1.6,
+          "ret": -5.3,
           "strategies": [
             "dividend_income"
           ]
@@ -2954,7 +2954,7 @@
       "name": "Sandfire Resources Limited",
       "cells": {
         "H2-2026": {
-          "ret": -1.4,
+          "ret": -2.6,
           "strategies": [
             "padley_momentum"
           ]
@@ -3005,7 +3005,7 @@
           ]
         },
         "H2-2026": {
-          "ret": 11.9,
+          "ret": 12.3,
           "strategies": [
             "dividend_income",
             "contrarian_value"
@@ -3017,7 +3017,7 @@
       "name": "Sonic Healthcare Limited",
       "cells": {
         "H2-2026": {
-          "ret": 10.3,
+          "ret": 12.3,
           "strategies": [
             "damodaran_dcf"
           ]
@@ -3028,7 +3028,7 @@
       "name": "Sigma Healthcare Limited",
       "cells": {
         "H2-2026": {
-          "ret": 3.9,
+          "ret": -1.1,
           "strategies": [
             "padley_momentum"
           ]
@@ -3114,7 +3114,7 @@
           ]
         },
         "H2-2026": {
-          "ret": 9.7,
+          "ret": 7.3,
           "strategies": [
             "quant_factors",
             "damodaran_dcf",
@@ -3171,7 +3171,7 @@
           ]
         },
         "H2-2026": {
-          "ret": -1.5,
+          "ret": -3.4,
           "strategies": [
             "quant_factors"
           ]
@@ -3194,7 +3194,7 @@
       "name": "Viva Energy Group Limited",
       "cells": {
         "H2-2026": {
-          "ret": 29.0,
+          "ret": 8.6,
           "strategies": [
             "dividend_income"
           ]
@@ -3205,7 +3205,7 @@
       "name": "Woodside Energy Group Ltd",
       "cells": {
         "H2-2026": {
-          "ret": 21.4,
+          "ret": 13.6,
           "strategies": [
             "dividend_income",
             "contrarian_value"
@@ -3247,7 +3247,7 @@
       "name": "Westgold Resources Limited",
       "cells": {
         "H2-2026": {
-          "ret": 37.0,
+          "ret": 29.6,
           "strategies": [
             "padley_momentum",
             "quant_factors"

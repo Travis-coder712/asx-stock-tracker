@@ -1,26 +1,26 @@
 [
   {
     "periodStart": "2023-07-01",
-    "asOf": "2026-12-07",
-    "aglTsr": 0.9,
-    "indexTsr": 27.21
+    "asOf": "2026-12-18",
+    "aglTsr": 2.33,
+    "indexTsr": 21.71
   },
   {
     "periodStart": "2024-07-01",
-    "asOf": "2026-12-07",
-    "aglTsr": -1.49,
-    "indexTsr": 18.8
+    "asOf": "2026-12-18",
+    "aglTsr": -0.1,
+    "indexTsr": 13.67
   },
   {
     "periodStart": "2025-07-01",
-    "asOf": "2026-12-07",
-    "aglTsr": 1.63,
-    "indexTsr": 7.85
+    "asOf": "2026-12-18",
+    "aglTsr": 3.07,
+    "indexTsr": 3.2
   },
   {
     "periodStart": "2026-07-01",
-    "asOf": "2026-12-07",
-    "aglTsr": 12.75,
-    "indexTsr": 5.85
+    "asOf": "2026-12-18",
+    "aglTsr": 14.35,
+    "indexTsr": 1.28
   }
 ]

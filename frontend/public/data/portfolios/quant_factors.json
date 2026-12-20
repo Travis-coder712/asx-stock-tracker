@@ -1054,7 +1054,7 @@
     "totalValue": 5579.45,
     "cash": 0.0,
     "numHoldings": 10,
-    "dailyReturn": -0.3225
+    "dailyReturn": -0.3224
   },
   {
     "date": "2024-08-07",
@@ -1110,7 +1110,7 @@
     "totalValue": 6112.38,
     "cash": 0.0,
     "numHoldings": 10,
-    "dailyReturn": 1.4846
+    "dailyReturn": 1.4845
   },
   {
     "date": "2024-08-19",
@@ -1187,7 +1187,7 @@
     "totalValue": 6362.28,
     "cash": 0.0,
     "numHoldings": 10,
-    "dailyReturn": -0.3341
+    "dailyReturn": -0.334
   },
   {
     "date": "2024-09-03",
@@ -1387,7 +1387,7 @@
   },
   {
     "date": "2024-10-11",
-    "totalValue": 6845.73,
+    "totalValue": 6845.72,
     "cash": 0.0,
     "numHoldings": 10,
     "dailyReturn": -0.0442
@@ -1492,7 +1492,7 @@
   },
   {
     "date": "2024-11-01",
-    "totalValue": 6947.75,
+    "totalValue": 6947.76,
     "cash": 0.0,
     "numHoldings": 10,
     "dailyReturn": -0.1461
@@ -1933,7 +1933,7 @@
   },
   {
     "date": "2025-02-04",
-    "totalValue": 7826.87,
+    "totalValue": 7826.88,
     "cash": 0.0,
     "numHoldings": 10,
     "dailyReturn": 1.1814
@@ -2073,7 +2073,7 @@
   },
   {
     "date": "2025-03-04",
-    "totalValue": 7549.66,
+    "totalValue": 7549.67,
     "cash": 0.0,
     "numHoldings": 10,
     "dailyReturn": -1.2498
@@ -2409,7 +2409,7 @@
   },
   {
     "date": "2025-05-14",
-    "totalValue": 8341.57,
+    "totalValue": 8341.56,
     "cash": 0.0,
     "numHoldings": 10,
     "dailyReturn": 2.911
@@ -2552,7 +2552,7 @@
     "totalValue": 8742.95,
     "cash": 0.0,
     "numHoldings": 10,
-    "dailyReturn": 0.0942
+    "dailyReturn": 0.0943
   },
   {
     "date": "2025-06-13",
@@ -3088,7 +3088,7 @@
   },
   {
     "date": "2025-09-29",
-    "totalValue": 10495.27,
+    "totalValue": 10495.28,
     "cash": 0.0,
     "numHoldings": 10,
     "dailyReturn": 0.2686
@@ -3242,7 +3242,7 @@
   },
   {
     "date": "2025-10-29",
-    "totalValue": 10124.12,
+    "totalValue": 10124.13,
     "cash": 0.0,
     "numHoldings": 10,
     "dailyReturn": -1.2923
@@ -3406,7 +3406,7 @@
     "totalValue": 9231.42,
     "cash": 0.0,
     "numHoldings": 10,
-    "dailyReturn": -1.3423
+    "dailyReturn": -1.3422
   },
   {
     "date": "2025-12-02",
@@ -3441,7 +3441,7 @@
     "totalValue": 8951.59,
     "cash": 0.0,
     "numHoldings": 10,
-    "dailyReturn": -1.269
+    "dailyReturn": -1.2689
   },
   {
     "date": "2025-12-09",
@@ -3543,7 +3543,7 @@
   },
   {
     "date": "2025-12-31",
-    "totalValue": 8527.42,
+    "totalValue": 8527.43,
     "cash": 0.0,
     "numHoldings": 10,
     "dailyReturn": -0.1061
@@ -3616,7 +3616,7 @@
     "totalValue": 8138.85,
     "cash": 0.0,
     "numHoldings": 10,
-    "dailyReturn": -1.6131
+    "dailyReturn": -1.6132
   },
   {
     "date": "2026-01-16",
@@ -3826,7 +3826,7 @@
     "totalValue": 7265.69,
     "cash": 0.0,
     "numHoldings": 10,
-    "dailyReturn": 1.5911
+    "dailyReturn": 1.591
   },
   {
     "date": "2026-03-02",
@@ -5209,9 +5209,72 @@
   },
   {
     "date": "2026-12-07",
-    "totalValue": 7386.49,
+    "totalValue": 7367.52,
     "cash": 0.0,
     "numHoldings": 10,
-    "dailyReturn": -0.7034
+    "dailyReturn": -0.9583
+  },
+  {
+    "date": "2026-12-08",
+    "totalValue": 7310.8,
+    "cash": 0.0,
+    "numHoldings": 10,
+    "dailyReturn": -0.7699
+  },
+  {
+    "date": "2026-12-09",
+    "totalValue": 7244.7,
+    "cash": 0.0,
+    "numHoldings": 10,
+    "dailyReturn": -0.9041
+  },
+  {
+    "date": "2026-12-10",
+    "totalValue": 7309.16,
+    "cash": 0.0,
+    "numHoldings": 10,
+    "dailyReturn": 0.8897
+  },
+  {
+    "date": "2026-12-11",
+    "totalValue": 7098.26,
+    "cash": 0.0,
+    "numHoldings": 10,
+    "dailyReturn": -2.8854
+  },
+  {
+    "date": "2026-12-14",
+    "totalValue": 7101.77,
+    "cash": 0.0,
+    "numHoldings": 10,
+    "dailyReturn": 0.0495
+  },
+  {
+    "date": "2026-12-15",
+    "totalValue": 7238.57,
+    "cash": 0.0,
+    "numHoldings": 10,
+    "dailyReturn": 1.9263
+  },
+  {
+    "date": "2026-12-16",
+    "totalValue": 7124.72,
+    "cash": 0.0,
+    "numHoldings": 10,
+    "dailyReturn": -1.5728
+  },
+  {
+    "date": "2026-12-17",
+    "totalValue": 7158.66,
+    "cash": 0.0,
+    "numHoldings": 10,
+    "dailyReturn": 0.4764
+  },
+  {
+    "date": "2026-12-18",
+    "totalValue": 7343.17,
+    "cash": 0.0,
+    "numHoldings": 10,
+    "dailyReturn": 2.5774
   }
 ]

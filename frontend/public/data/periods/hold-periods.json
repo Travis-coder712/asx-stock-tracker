@@ -75,7 +75,7 @@
           {
             "months": 18,
             "endDate": "2025-07-02",
-            "value": 8747.15,
+            "value": 8747.16,
             "returnPct": 74.9
           },
           {
@@ -99,7 +99,7 @@
           "QAN",
           "WOR"
         ],
-        "buyValue": 5000.63,
+        "buyValue": 5001.08,
         "holdPeriods": [
           {
             "months": 6,
@@ -122,7 +122,7 @@
           {
             "months": 24,
             "endDate": "2026-01-02",
-            "value": 6756.04,
+            "value": 6756.05,
             "returnPct": 35.1
           }
         ]
@@ -308,7 +308,7 @@
           "QAN",
           "WOR"
         ],
-        "buyValue": 4956.49,
+        "buyValue": 4955.56,
         "holdPeriods": [
           {
             "months": 6,
@@ -320,13 +320,13 @@
             "months": 12,
             "endDate": "2025-07-01",
             "value": 6306.98,
-            "returnPct": 27.2
+            "returnPct": 27.3
           },
           {
             "months": 18,
             "endDate": "2025-12-31",
             "value": 6583.89,
-            "returnPct": 32.8
+            "returnPct": 32.9
           },
           {
             "months": 24,
@@ -457,9 +457,9 @@
           },
           {
             "months": 24,
-            "endDate": "2026-12-07",
-            "value": 7797.4,
-            "returnPct": -3.8
+            "endDate": "2026-12-18",
+            "value": 7896.08,
+            "returnPct": -2.6
           }
         ]
       },
@@ -498,9 +498,9 @@
           },
           {
             "months": 24,
-            "endDate": "2026-12-07",
-            "value": 8161.28,
-            "returnPct": 12.7
+            "endDate": "2026-12-18",
+            "value": 8117.7,
+            "returnPct": 12.1
           }
         ]
       },
@@ -517,7 +517,7 @@
           "QAN",
           "WOR"
         ],
-        "buyValue": 5618.4,
+        "buyValue": 5617.97,
         "holdPeriods": [
           {
             "months": 6,
@@ -539,9 +539,9 @@
           },
           {
             "months": 24,
-            "endDate": "2026-12-07",
-            "value": 5595.66,
-            "returnPct": -0.4
+            "endDate": "2026-12-18",
+            "value": 5466.06,
+            "returnPct": -2.7
           }
         ]
       },
@@ -577,9 +577,9 @@
           },
           {
             "months": 24,
-            "endDate": "2026-12-07",
-            "value": 5588.61,
-            "returnPct": 18.2
+            "endDate": "2026-12-18",
+            "value": 5446.71,
+            "returnPct": 15.2
           }
         ]
       },
@@ -618,9 +618,9 @@
           },
           {
             "months": 24,
-            "endDate": "2026-12-07",
-            "value": 5694.85,
-            "returnPct": 16.5
+            "endDate": "2026-12-18",
+            "value": 5559.88,
+            "returnPct": 13.8
           }
         ]
       }
@@ -660,15 +660,15 @@
           },
           {
             "months": 18,
-            "endDate": "2026-12-07",
-            "value": 8863.92,
-            "returnPct": -6.5
+            "endDate": "2026-12-18",
+            "value": 8827.33,
+            "returnPct": -6.9
           },
           {
             "months": 24,
-            "endDate": "2026-12-07",
-            "value": 8863.92,
-            "returnPct": -6.5
+            "endDate": "2026-12-18",
+            "value": 8827.33,
+            "returnPct": -6.9
           }
         ]
       },
@@ -701,15 +701,15 @@
           },
           {
             "months": 18,
-            "endDate": "2026-12-07",
-            "value": 9214.35,
-            "returnPct": 10.5
+            "endDate": "2026-12-18",
+            "value": 8837.39,
+            "returnPct": 6.0
           },
           {
             "months": 24,
-            "endDate": "2026-12-07",
-            "value": 9214.35,
-            "returnPct": 10.5
+            "endDate": "2026-12-18",
+            "value": 8837.39,
+            "returnPct": 6.0
           }
         ]
       },
@@ -726,7 +726,7 @@
           "QAN",
           "WOR"
         ],
-        "buyValue": 6089.99,
+        "buyValue": 6091.33,
         "holdPeriods": [
           {
             "months": 6,
@@ -742,15 +742,15 @@
           },
           {
             "months": 18,
-            "endDate": "2026-12-07",
-            "value": 5576.6,
-            "returnPct": -8.4
+            "endDate": "2026-12-18",
+            "value": 5437.92,
+            "returnPct": -10.7
           },
           {
             "months": 24,
-            "endDate": "2026-12-07",
-            "value": 5576.6,
-            "returnPct": -8.4
+            "endDate": "2026-12-18",
+            "value": 5437.92,
+            "returnPct": -10.7
           }
         ]
       },
@@ -780,15 +780,15 @@
           },
           {
             "months": 18,
-            "endDate": "2026-12-07",
-            "value": 5641.24,
-            "returnPct": 10.9
+            "endDate": "2026-12-18",
+            "value": 5503.58,
+            "returnPct": 8.2
           },
           {
             "months": 24,
-            "endDate": "2026-12-07",
-            "value": 5641.24,
-            "returnPct": 10.9
+            "endDate": "2026-12-18",
+            "value": 5503.58,
+            "returnPct": 8.2
           }
         ]
       },
@@ -821,15 +821,15 @@
           },
           {
             "months": 18,
-            "endDate": "2026-12-07",
-            "value": 5523.02,
-            "returnPct": 10.3
+            "endDate": "2026-12-18",
+            "value": 5377.62,
+            "returnPct": 7.4
           },
           {
             "months": 24,
-            "endDate": "2026-12-07",
-            "value": 5523.02,
-            "returnPct": 10.3
+            "endDate": "2026-12-18",
+            "value": 5377.62,
+            "returnPct": 7.4
           }
         ]
       }
@@ -853,7 +853,7 @@
           "CHC",
           "TNE"
         ],
-        "buyValue": 9178.35,
+        "buyValue": 9177.35,
         "holdPeriods": [
           {
             "months": 6,
@@ -863,21 +863,21 @@
           },
           {
             "months": 12,
-            "endDate": "2026-12-07",
-            "value": 8993.34,
-            "returnPct": -2.0
+            "endDate": "2026-12-18",
+            "value": 8627.42,
+            "returnPct": -6.0
           },
           {
             "months": 18,
-            "endDate": "2026-12-07",
-            "value": 8993.34,
-            "returnPct": -2.0
+            "endDate": "2026-12-18",
+            "value": 8627.42,
+            "returnPct": -6.0
           },
           {
             "months": 24,
-            "endDate": "2026-12-07",
-            "value": 8993.34,
-            "returnPct": -2.0
+            "endDate": "2026-12-18",
+            "value": 8627.42,
+            "returnPct": -6.0
           }
         ]
       },
@@ -894,7 +894,7 @@
           "360",
           "SGP"
         ],
-        "buyValue": 8900.96,
+        "buyValue": 8900.0,
         "holdPeriods": [
           {
             "months": 6,
@@ -904,21 +904,21 @@
           },
           {
             "months": 12,
-            "endDate": "2026-12-07",
-            "value": 8713.31,
-            "returnPct": -2.1
+            "endDate": "2026-12-18",
+            "value": 8249.63,
+            "returnPct": -7.3
           },
           {
             "months": 18,
-            "endDate": "2026-12-07",
-            "value": 8713.31,
-            "returnPct": -2.1
+            "endDate": "2026-12-18",
+            "value": 8249.63,
+            "returnPct": -7.3
           },
           {
             "months": 24,
-            "endDate": "2026-12-07",
-            "value": 8713.31,
-            "returnPct": -2.1
+            "endDate": "2026-12-18",
+            "value": 8249.63,
+            "returnPct": -7.3
           }
         ]
       },
@@ -935,7 +935,7 @@
           "QAN",
           "WOR"
         ],
-        "buyValue": 6439.77,
+        "buyValue": 6439.03,
         "holdPeriods": [
           {
             "months": 6,
@@ -945,21 +945,21 @@
           },
           {
             "months": 12,
-            "endDate": "2026-12-07",
-            "value": 5703.06,
-            "returnPct": -11.4
+            "endDate": "2026-12-18",
+            "value": 5576.74,
+            "returnPct": -13.4
           },
           {
             "months": 18,
-            "endDate": "2026-12-07",
-            "value": 5703.06,
-            "returnPct": -11.4
+            "endDate": "2026-12-18",
+            "value": 5576.74,
+            "returnPct": -13.4
           },
           {
             "months": 24,
-            "endDate": "2026-12-07",
-            "value": 5703.06,
-            "returnPct": -11.4
+            "endDate": "2026-12-18",
+            "value": 5576.74,
+            "returnPct": -13.4
           }
         ]
       },
@@ -983,21 +983,21 @@
           },
           {
             "months": 12,
-            "endDate": "2026-12-07",
-            "value": 5744.99,
-            "returnPct": 0.1
+            "endDate": "2026-12-18",
+            "value": 5589.07,
+            "returnPct": -2.7
           },
           {
             "months": 18,
-            "endDate": "2026-12-07",
-            "value": 5744.99,
-            "returnPct": 0.1
+            "endDate": "2026-12-18",
+            "value": 5589.07,
+            "returnPct": -2.7
           },
           {
             "months": 24,
-            "endDate": "2026-12-07",
-            "value": 5744.99,
-            "returnPct": 0.1
+            "endDate": "2026-12-18",
+            "value": 5589.07,
+            "returnPct": -2.7
           }
         ]
       },
@@ -1024,21 +1024,21 @@
           },
           {
             "months": 12,
-            "endDate": "2026-12-07",
-            "value": 5609.97,
-            "returnPct": -2.1
+            "endDate": "2026-12-18",
+            "value": 5458.72,
+            "returnPct": -4.7
           },
           {
             "months": 18,
-            "endDate": "2026-12-07",
-            "value": 5609.97,
-            "returnPct": -2.1
+            "endDate": "2026-12-18",
+            "value": 5458.72,
+            "returnPct": -4.7
           },
           {
             "months": 24,
-            "endDate": "2026-12-07",
-            "value": 5609.97,
-            "returnPct": -2.1
+            "endDate": "2026-12-18",
+            "value": 5458.72,
+            "returnPct": -4.7
           }
         ]
       }
